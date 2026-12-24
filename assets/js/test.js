@@ -1,7 +1,7 @@
 /* test.js — « Ma carte est-elle en règle ? » : questions selon la façon de vendre, réponse point par point */
 (function () {
   'use strict';
-  const K = window.K, h = K.h, el = document.getElementById('test'), R = {}, a = (h1, t) => h('a', { href: h1 }, t);
+  const K = window.K, nb = s => (typeof s === 'string' ? s.replace(/« /g, '«\u00a0').replace(/ ([»:;?!])/g, '\u00a0$1').replace(/R(\d{3})-(\d+)/g, 'R$1\u2060-\u2060$2') : s), h = (t, ...k) => K.h(t, ...k.map(x => (Array.isArray(x) ? x.map(nb) : nb(x)))), el = document.getElementById('test'), R = {}, a = (h1, t) => h('a', { href: h1 }, t);
   const Q = [
     { k: 'vente', multi: true, q: 'Comment vendez-vous ?', aide: 'Plusieurs réponses possibles.', r: [['place', 'Repas servis sur place'], ['vitrine', 'En vitrine ou au comptoir'], ['emporter', 'À emporter, marché, food-truck'], ['distance', 'En livraison, en ligne ou par téléphone'], ['coll', 'Cantine ou restaurant d’entreprise']] },
     { k: 'ecrit', q: 'Vos allergènes sont-ils écrits quelque part ?', r: [['oui', 'Oui, plat par plat'], ['general', 'Une phrase générale du type « peut contenir des allergènes »'], ['non', 'Non, on répond quand on nous demande']] },
