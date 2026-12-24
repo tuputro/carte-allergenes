@@ -3,6 +3,8 @@
   'use strict';
   const K = window.K, $ = K.$, $$ = K.$$, root = document.documentElement;
   const cale = () => { const t = $('.tete'); if (t) root.style.setProperty('--haut-menu', Math.max(0, t.getBoundingClientRect().bottom) + 'px'); };
+  /* double clic sur un téléchargement : un seul fichier (le kit ne protège pas les boutons de ses fenêtres) */
+  const telecharge = K.download; let dernier = ''; K.download = async (blob, nom) => { if (nom === dernier) return false; dernier = nom; setTimeout(() => { dernier = ''; }, 1500); return telecharge(blob, nom); };
   /* bouton : attente puis succès, sans changer sa largeur */
   K.occupe = async (b, f) => { if (b.dataset.occupe) return; b.dataset.occupe = 1; b.classList.add('attend'); b.setAttribute('aria-busy', 'true'); try { await new Promise(r => setTimeout(r, 60)); const r = await f(); b.classList.remove('attend'); if (r !== false) { b.classList.add('fait'); setTimeout(() => b.classList.remove('fait'), 1600); } return r; } catch (e) { b.classList.remove('attend'); console.error(e); K.toast('Quelque chose a bloqué. Rechargez la page : vos réponses sont gardées.', 'bad'); } finally { b.removeAttribute('aria-busy'); delete b.dataset.occupe; } };
   const go = () => { cale(); addEventListener('resize', cale); const m = $('[data-menu]'); if (m) m.addEventListener('click', cale, true);
