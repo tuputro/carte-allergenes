@@ -73,7 +73,7 @@ Pâte feuilletée|G=b|L S|feuillete,feuilletee,vol-au-vent|Pur beurre ou margari
 Pâte brisée|G=b|L E S|pate a tarte,fond de tarte|
 Pâte sablée|G=b L|E N=a|sable,sables|
 Pâte à pizza|G=b|S L|pate a pizza|
-Pâte à choux|G=b E L||chou,choux|
+Pâte à choux|G=b E L||chou a la creme,choux a la creme|
 Pâte à crêpes|G=b E L||crepe,crepes|
 Pâte à galettes de sarrasin||G=b E|galette bretonne,galette de sarrasin|Demandez si la crêperie ajoute du froment ou de l’œuf.
 Pâte à gaufres|G=b E L||gaufre,gaufres|
@@ -110,13 +110,16 @@ Ricotta|L||brousse,brocciu|
 Mozzarella|L||mozza,burrata,stracciatella|
 Parmesan|L|E|parmigiano,pecorino|Le grana padano, souvent servi à sa place, est fait avec une protéine d’œuf (lysozyme).
 Grana padano|L E|||Fabriqué avec du lysozyme, une protéine de blanc d’œuf.
-Emmental|L||gruyere,comte,beaufort,abondance|
+Emmental|L||gruyere,abondance|
+Comté|L||beaufort|
 Fromage râpé|L||fromage,fromages|
 Fromage à raclette|L|E|raclette|Certains fromages à pâte pressée sont faits avec du lysozyme d’œuf.
 Fromage de chèvre|L||chevre,crottin,buche de chevre|
 Feta|L|||
 Halloumi|L|||
-Bleu|L||roquefort,gorgonzola,fourme,bleu d’auvergne|
+Bleu|L||bleu d’auvergne,fourme|
+Roquefort|L|||
+Gorgonzola|L|||
 Reblochon|L|||
 Camembert|L||brie,coulommiers|
 Cheddar|L||fromage a burger|
@@ -131,11 +134,14 @@ Margarine||L S||
 Glace à la crème|L|E G=b S N=oai A|glace,glaces,creme glacee,boule de glace|Demandez la fiche du glacier parfum par parfum.
 Sorbet||L E N=a|sorbets|Même bac, même cuillère : pensez aux traces.
 #Viandes, charcuterie et protéines végétales
-Bœuf|||entrecote,steak,bavette,onglet,faux-filet,rumsteck,cote de boeuf,paleron,viande hachee|
-Veau|||escalope de veau,osso buco|
-Porc|||filet mignon,travers de porc,echine|
+Bœuf|||entrecote,steak,bavette,onglet,faux-filet,rumsteck,cote de boeuf,paleron,viande hachee,boeuf hache|
+Veau|||escalope de veau,osso buco,noix de veau,ris de veau,foie de veau|
+Porc|||cochon,cochon de lait,filet mignon,poitrine de cochon,travers de porc,echine|
 Agneau|||gigot,souris d’agneau,mouton|
-Volaille|||poulet,dinde,poule,coq,pintade,blanc de poulet|
+Volaille|||volailles,blanc de poulet|
+Poulet|||poulet fermier,supreme de poulet|
+Dinde||||
+Pintade|||coq,poule|
 Canard|||magret,confit de canard,aiguillettes|
 Lapin||||
 Gésiers|||gesier|
@@ -143,7 +149,7 @@ Viande marinée||G=b S M Y|marinade|Les marinades prêtes à l’emploi cumulent
 Viande à kebab||G=b L S Y M|kebab,doner,gyros|Demandez la fiche de la broche à votre fournisseur.
 Jambon cuit||L S|jambon,jambon blanc|
 Jambon cru|||jambon de bayonne,jambon serrano,prosciutto,coppa,bresaola|
-Lardons||L|lardon,poitrine fumee,bacon,pancetta,guanciale|
+Lardons||L|lardon,poitrine fumee,lard,lard fume,bacon,pancetta,guanciale|
 Saucisse||G=b L S M Y U|saucisses,saucisse de toulouse,chipolata,chipolatas|
 Merguez||G=b S M U|merguez|
 Saucisse de Francfort||L S M Y G=b|knack,saucisse de strasbourg,saucisse hot-dog|
@@ -152,7 +158,7 @@ Saucisson sec||L N=oi|saucisson,rosette,salami|
 Boudin noir||L G=b Y||
 Boudin blanc|L|E G=b S Y||
 Andouillette||M U G=b|andouille|
-Pâté de campagne||E G=b L N=i U|terrine,pate,pate en croute|
+Pâté de campagne||E G=b L N=i U|terrine,terrine de campagne,terrine en croute|
 Mousse de foie||L E G=b S||
 Mortadelle||N=i L S||La vraie mortadelle porte souvent des pistaches.
 Rillettes|||rillette|
@@ -169,13 +175,20 @@ Gélatine||P|gelatine|Porc ou bœuf le plus souvent, parfois poisson.
 Saumon|P||pave de saumon|
 Saumon fumé|P||truite fumee|
 Thon|P||thon rouge,thon en boite|
-Cabillaud|P||dos de cabillaud,lieu,colin,merlu,merlan,poisson,poisson blanc|
+Cabillaud|P||dos de cabillaud,poisson,poisson blanc,poisson du jour|
+Lieu|P||lieu jaune,lieu noir|
+Merlu|P||colin,merlan|
 Morue|P||brandade|
-Dorade|P||daurade,bar,loup,rouget,saint-pierre|
+Dorade|P||daurade,saint-pierre|
+Bar|P||loup,loup de mer,filet de bar|
+Rouget|P||rougets|
 Sole|P||limande,plie,turbot|
 Truite|P|||
-Lotte|P||raie|
-Sardines|P||sardine,maquereau,hareng|
+Lotte|P|||
+Raie|P||aile de raie|
+Sardines|P||sardine|
+Maquereau|P||maquereaux|
+Hareng|P||harengs|
 Haddock|P||eglefin|
 Anchois|P||anchoiade|
 Œufs de poisson|P||caviar,oeufs de lump,ikura,tobiko,poutargue|
@@ -198,9 +211,11 @@ Pâte de crevettes|C|P|belacan|
 Chips de crevettes|C|P||
 Moules|K||moule|
 Huîtres|K||huitre|
-Coquilles Saint-Jacques|K||saint-jacques,petoncles|
-Palourdes|K||coques,praires,vongole,bulots,bigorneaux|
-Calamars|K||encornets,calamar,chipirons,seiche|
+Coquilles Saint-Jacques|K||saint-jacques,noix de saint-jacques,noix de st-jacques,st-jacques,petoncles|
+Palourdes|K||coques,praires,vongole|
+Bulots et bigorneaux|K||bulots,bigorneaux|
+Calamars|K||encornets,calamar,chipirons|
+Seiche|K||seiches|
 Poulpe|K||pieuvre|
 Escargots|K||escargot|Les escargots sont des mollusques, même terrestres.
 Encre de seiche|K|||
@@ -208,7 +223,8 @@ Sauce huître|K|G=b S|sauce d’huitre|
 Mélange de fruits de mer|C K|P U|fruits de mer|
 #Légumes, fruits et légumes secs
 Tomate|||tomates,tomates cerises,coulis de tomate maison|
-Oignon|||oignons,echalote,echalotes|
+Oignon|||oignons|
+Échalote|||echalotes|
 Ail||||
 Carotte|||carottes|
 Pommes de terre|||pomme de terre,patate,patates,pommes grenaille|
@@ -216,11 +232,26 @@ Frites surgelées||G=b|frites,potatoes|Certaines frites surgelées sont enrobée
 Purée en flocons||U L|puree|Les flocons sont souvent traités aux sulfites.
 Salade verte|||laitue,mesclun,roquette,salade,mache,crudites|
 Concombre||||
-Courgette|||courgettes,aubergine,aubergines,poivron,poivrons,legumes,legumes grilles|
+Courgette|||courgettes|
+Aubergine|||aubergines|
+Poivron|||poivrons|
+Fenouil||||
+Artichaut|||artichauts|
+Légumes de saison|||legumes,legumes grilles,petits legumes|
 Poireau|||poireaux|
 Potiron|||potimarron,courge,butternut|
-Haricots verts|||epinards,petits pois,brocoli,asperges|
-Chou|||chou rouge,coleslaw|
+Haricots verts||||
+Épinards|||epinard|
+Petits pois|||pois,pois casses|
+Brocoli||||
+Chou-fleur||||
+Blettes||||
+Endives|||endive|
+Asperges|||asperge|
+Radis||||
+Navet|||navets,panais|
+Chou|||chou vert,chou chinois,pak choi|
+Chou rouge||||
 Champignons|||champignon,cepes,girolles|
 Champignons en conserve||U|champignons de paris en boite|
 Céleri branche|Y||celeri|
@@ -228,7 +259,8 @@ Céleri-rave|Y||celeri remoulade|
 Betterave|||betteraves|
 Avocat|||avocats|
 Maïs doux|||mais|
-Haricots rouges|||haricots blancs,haricots,flageolets|
+Haricots rouges||||
+Haricots blancs|||haricots,flageolets,cocos de paimpol|
 Lentilles||G=b|lentille|Du blé peut se glisser au triage. L’Anses signale aussi des allergies aux lentilles.
 Pois chiches|||pois chiche|
 Edamame|S||feves de soja|
@@ -244,16 +276,29 @@ Wasabi||M S||Les pâtes de wasabi contiennent souvent du raifort et de la moutar
 Gingembre mariné||U||
 Algue nori||C P K|nori,algues|Traces de fruits de mer possibles selon la récolte.
 Truffe|||huile de truffe|
-Herbes fraîches|||persil,basilic,coriandre,ciboulette,thym,menthe|
-Citron|||citrons,orange,oranges,agrumes|
+Herbes fraîches|||persil,basilic,coriandre,ciboulette,thym,menthe,romarin,aneth,estragon|
+Épices simples|||poivre,muscade,noix de muscade,cannelle,cumin,paprika,safran,curcuma|
+Citron|||citrons,citron vert|
+Orange|||oranges,agrumes|
 Jus de citron en bouteille||U|jus de citron|
-Pommes|||pomme,poire,poires|
-Fruits rouges|||fraise,fraises,framboise,framboises,myrtilles,cerises|
-Fruits frais|||fruits,banane,mangue,ananas,kiwi,peche,abricot|L’Anses signale le kiwi parmi les allergies émergentes.
+Pommes|||pomme|
+Poires|||poire|
+Fruits rouges|||myrtilles,cassis,mures|
+Fraises|||fraise|
+Framboises|||framboise|
+Cerises|||cerise,griottes|
+Fruits frais|||fruits,melon,raisin|
+Banane|||bananes|
+Mangue|||mangues|
+Ananas||||
+Pêche ou abricot|||peche,peches,abricot,abricots|
+Kiwi|||kiwis|L’Anses signale le kiwi parmi les allergies émergentes.
 Raisins secs||U|raisin sec|
-Abricots secs||U|figues seches,dattes,pruneaux|
+Abricots secs||U|figues seches,fruits secs|
+Pruneaux||U|pruneau|
+Dattes||U|datte|
 Fruits confits||U||
-Marrons|||chataignes,creme de marron|Pas dans la liste des huit fruits à coque.
+Marrons|||chataignes,chataigne,creme de marron|Pas dans la liste des huit fruits à coque.
 Noix de coco râpée||U|coco,noix de coco|Pas dans la liste des huit fruits à coque.
 #Fruits à coque et graines
 Amandes|N=a||amande,amandes effilees|
@@ -321,26 +366,36 @@ Bouillon de légumes||Y G=b S|court-bouillon|
 Bouillon de bœuf||Y G=b L S||
 Fond de veau||G=b Y L S U|fond brun,jus de viande,demi-glace,jus|
 Roux|G=b L|||
-Harissa|||piment,sauce piquante|
+Harissa|||sauce piquante|
+Piment|||piments,piment d’espelette,pili-pili|
 Chutney||U M||
 Concentré de tomate||||
 Huile d’olive|||huile|
 Huile de tournesol|||huile de colza|
 Huile de soja raffinée|||huile vegetale|L’huile de soja entièrement raffinée est dispensée de déclaration par l’annexe II.
 Lécithine de soja|S||e322|
-Levure chimique||G=b|levure|
+Levure chimique||G=b|poudre a lever|
+Levure de boulanger|||levure fraiche,levure,levain|
+Malt ou améliorant de panification||G=bo S|ameliorant,malt|Souvent à base de blé malté, d’orge ou de farine de soja : lisez la fiche du meunier.
 Sel de céleri|Y|||
 #Vins, bières et alcools
 Vin blanc|U||vin blanc sec,champagne,cremant|La cuisson ne suffit pas à garantir moins de 10 mg/l : déclarez-le.
 Vin rouge|U||bourguignon|
 Bière|G=o|G=b|biere,biere blonde|
 Cidre||U|cidre brut|
-Porto ou madère|U||porto,madere,marsala,vermouth|
-Rhum, cognac ou whisky|||rhum,cognac,whisky,calvados,armagnac,kirsch|Les céréales et noix qui servent à distiller l’alcool sont dispensées de déclaration.
+Porto ou madère|U||porto,madere,vermouth|
+Marsala|U|||
+Rhum||||Les céréales et noix qui servent à distiller l’alcool sont dispensées de déclaration.
+Cognac ou armagnac|||cognac,armagnac|
+Whisky||||Les céréales qui servent à distiller l’alcool sont dispensées de déclaration.
+Kirsch ou calvados|||kirsch,calvados,eau-de-vie|
+Crème de cassis||U|liqueur de cassis,liqueur de fruits|
 Liqueur d’amande||N=a|amaretto|
 Sirop d’orgeat|N=a||orgeat|
 #Sucré et pâtisserie
-Sucre|||sucre glace,miel,sirop d’erable|
+Sucre|||sucre glace,cassonade|
+Miel||||
+Sirop d’érable||||
 Caramel|||caramel liquide|
 Caramel au beurre salé|L||beurre sale caramel|
 Chocolat noir||L S N=ao|chocolat,pepites de chocolat|La lécithine de soja et des traces de lait sont fréquentes.
@@ -353,9 +408,12 @@ Meringue|E|N=a|meringues|
 Fondant pâtissier||S|glacage|
 Confiture||U|confitures,gelee,coulis de fruits|
 Compote|||compote de pommes|
+Jus de fruits|||jus d’orange,jus de pomme,jus de pommes,jus d’ananas,jus de raisin,nectar|
+Soda ou limonade|||soda,limonade,cola|
 Décors en sucre||G=b L S|vermicelles en sucre,decors|
 Guimauve||E|marshmallow,chamallow|
-Café|||cafe,the|
+Café||||
+Thé|||infusion|
 Vanille||||
 `;
   /* plat | section | nom anglais | ingrédients de la bibliothèque | métiers (r restaurant, b boulangerie, s snack, f food-truck, t traiteur, g glacier, c cantine, h hôtel) */
@@ -363,7 +421,7 @@ Vanille||||
 Œufs mayonnaise|e|Eggs with mayonnaise|Œufs, Mayonnaise, Salade verte|rch
 Œufs cocotte|e|Baked eggs with cream|Œufs, Crème fraîche, Lardons, Pain|rh
 Salade niçoise|e|Niçoise salad|Salade verte, Thon, Œufs, Anchois, Tomate, Olives, Haricots verts, Vinaigrette|rsth
-Salade César|e|Caesar salad|Salade verte, Volaille, Parmesan, Croûtons, Sauce César|rsfth
+Salade César|e|Caesar salad|Salade verte, Poulet, Parmesan, Croûtons, Sauce César|rsfth
 Salade de chèvre chaud|e|Warm goat cheese salad|Salade verte, Fromage de chèvre, Pain, Sucre, Noix, Vinaigrette|rh
 Salade landaise|e|Landes salad with duck|Salade verte, Gésiers, Canard, Foie gras, Croûtons, Vinaigrette|r
 Salade lyonnaise|e|Lyon-style salad|Salade verte, Lardons, Œufs, Croûtons, Vinaigrette|r
@@ -376,21 +434,21 @@ Poireaux vinaigrette|e|Leeks with vinaigrette|Poireau, Œufs, Vinaigrette|r
 Soupe à l’oignon gratinée|e|French onion soup|Oignon, Bouillon de bœuf, Vin blanc, Farine de blé, Beurre, Pain, Emmental|rh
 Velouté de potiron|e|Pumpkin soup|Potiron, Crème liquide, Bouillon de légumes, Oignon|rtch
 Soupe de poisson|e|Fish soup|Fumet de poisson, Cabillaud, Tomate, Rouille, Croûtons, Emmental|r
-Gaspacho|e|Gazpacho|Tomate, Concombre, Courgette, Pain, Vinaigre de vin, Huile d’olive|rt
+Gaspacho|e|Gazpacho|Tomate, Concombre, Poivron, Pain, Vinaigre de vin, Huile d’olive|rt
 Soupe miso|e|Miso soup|Miso, Dashi, Tofu, Algue nori|rs
 Terrine de campagne|e|Country terrine|Pâté de campagne, Cornichons, Pain|rth
 Foie gras et toasts|e|Foie gras with toast|Foie gras, Pain, Confiture|rth
 Assiette de charcuterie|e|Cold meat platter|Jambon cru, Saucisson sec, Pâté de campagne, Cornichons, Beurre, Pain|rh
 Planche de fromages|e|Cheese board|Emmental, Fromage de chèvre, Camembert, Bleu, Noix, Pain|rh
 Escargots de Bourgogne|e|Burgundy snails|Escargots, Beurre, Ail, Herbes fraîches, Pain|rt
-Huîtres|e|Oysters|Huîtres, Pain de campagne, Beurre, Vinaigre de vin, Oignon|r
+Huîtres|e|Oysters|Huîtres, Pain de campagne, Beurre, Vinaigre de vin, Échalote|r
 Saumon fumé et toasts|e|Smoked salmon with toast|Saumon fumé, Crème fraîche, Pain de mie, Citron|rth
 Tartare de saumon|e|Salmon tartare|Saumon, Oignon, Citron, Huile d’olive, Herbes fraîches|r
 Carpaccio de bœuf|e|Beef carpaccio|Bœuf, Parmesan, Salade verte, Huile d’olive, Câpres|r
 Tomates mozzarella|e|Tomato and mozzarella salad|Tomate, Mozzarella, Pesto, Huile d’olive|rth
 Burrata et tomates|e|Burrata with tomatoes|Mozzarella, Tomate, Pesto, Vinaigre balsamique|r
 Beignets de calamars|e|Fried squid rings|Calamars, Pâte à beignets, Sauce tartare|rs
-Accras de morue|e|Cod fritters|Morue, Farine de blé, Œufs, Levure chimique, Harissa|rsft
+Accras de morue|e|Cod fritters|Morue, Farine de blé, Œufs, Levure chimique, Piment|rsft
 Nems au porc|e|Pork spring rolls|Porc, Galettes de riz, Nouilles de riz, Œufs, Champignons, Sauce nuoc-mâm|rst
 Rouleaux de printemps|e|Fresh spring rolls|Galettes de riz, Crevettes, Nouilles de riz, Salade verte, Herbes fraîches, Sauce nuoc-mâm, Cacahuètes|rst
 Samoussas au bœuf|e|Beef samosas|Feuilles de brick, Bœuf, Curry en poudre, Oignon|rst
@@ -400,7 +458,7 @@ Tempura de crevettes|e|Prawn tempura|Crevettes, Pâte à tempura, Sauce soja|r
 Houmous et pain pita|e|Hummus with pita|Houmous, Pain pita, Huile d’olive|rsft
 Guacamole et chips de maïs|e|Guacamole and tortilla chips|Guacamole, Tortilla de maïs|rsf
 Quiche lorraine|e|Quiche Lorraine|Pâte brisée, Œufs, Crème fraîche, Lardons, Emmental|brtcsh
-Quiche aux légumes|e|Vegetable quiche|Pâte brisée, Œufs, Crème fraîche, Courgette, Emmental|bt
+Quiche aux légumes|e|Vegetable quiche|Pâte brisée, Œufs, Crème fraîche, Courgette, Poivron, Emmental|bt
 Tarte à l’oignon|e|Onion tart|Pâte brisée, Oignon, Œufs, Crème fraîche, Lardons|rbt
 Croque-monsieur|e|Toasted ham and cheese sandwich|Pain de mie, Jambon cuit, Emmental, Sauce béchamel|rbsh
 Gougères|e|Cheese puffs|Pâte à choux, Emmental|bt
@@ -409,7 +467,7 @@ Tapenade et toasts|e|Olive tapenade with toast|Tapenade, Pain|rt
 Blanquette de veau|p|Veal in white sauce|Veau, Crème liquide, Farine de blé, Beurre, Jaune d’œuf, Bouillon de volaille, Champignons, Carotte, Riz|rtch
 Bœuf bourguignon|p|Beef Burgundy|Bœuf, Vin rouge, Lardons, Farine de blé, Fond de veau, Carotte, Champignons, Oignon|rtch
 Pot-au-feu|p|Boiled beef and vegetables|Bœuf, Céleri branche, Poireau, Carotte, Pommes de terre, Moutarde|rt
-Coq au vin|p|Chicken in red wine|Volaille, Vin rouge, Lardons, Farine de blé, Fond de veau, Champignons|r
+Coq au vin|p|Chicken in red wine|Pintade, Vin rouge, Lardons, Farine de blé, Fond de veau, Champignons|r
 Cassoulet|p|Cassoulet (bean, duck and sausage stew)|Haricots rouges, Canard, Saucisse, Porc, Bouillon de volaille, Chapelure|rt
 Choucroute garnie|p|Sauerkraut with sausages|Choucroute, Saucisse de Francfort, Porc, Vin blanc, Pommes de terre, Moutarde|rt
 Steak frites|p|Steak and chips|Bœuf, Frites surgelées, Beurre|rsfch
@@ -423,40 +481,40 @@ Lasagnes à la bolognaise|p|Beef lasagne|Feuilles de lasagnes, Sauce bolognaise,
 Spaghetti bolognaise|p|Spaghetti Bolognese|Pâtes sèches, Sauce bolognaise, Bœuf, Parmesan|rsch
 Pâtes à la carbonara|p|Pasta carbonara|Pâtes sèches, Lardons, Jaune d’œuf, Parmesan, Crème liquide|rsh
 Tagliatelles au saumon|p|Salmon tagliatelle|Pâtes fraîches aux œufs, Saumon, Crème liquide|rh
-Penne à l’arrabbiata|p|Penne in spicy tomato sauce|Pâtes sèches, Sauce tomate, Harissa, Ail|rs
+Penne à l’arrabbiata|p|Penne in spicy tomato sauce|Pâtes sèches, Sauce tomate, Piment, Ail|rs
 Pâtes au pesto|p|Pasta with pesto|Pâtes sèches, Pesto, Parmesan|rsc
 Risotto aux champignons|p|Mushroom risotto|Riz, Champignons, Vin blanc, Parmesan, Beurre, Bouillon de légumes|rh
-Gnocchis au gorgonzola|p|Gnocchi with blue cheese|Gnocchis, Bleu, Crème liquide|r
+Gnocchis au gorgonzola|p|Gnocchi with blue cheese|Gnocchis, Gorgonzola, Crème liquide|r
 Moules marinières|p|Mussels in white wine|Moules, Vin blanc, Beurre, Oignon, Céleri branche, Herbes fraîches|r
 Moules à la crème et frites|p|Mussels in cream with chips|Moules, Crème fraîche, Vin blanc, Oignon, Frites surgelées|r
-Filet de dorade|p|Sea bream fillet|Dorade, Huile d’olive, Courgette, Riz|rh
+Filet de dorade|p|Sea bream fillet|Dorade, Huile d’olive, Fenouil, Riz|rh
 Sole meunière|p|Sole in butter|Sole, Farine de blé, Beurre, Citron|r
-Dos de cabillaud au beurre blanc|p|Cod with butter sauce|Cabillaud, Beurre blanc, Pommes de terre|rth
+Dos de cabillaud au beurre blanc|p|Cod with butter sauce|Cabillaud, Beurre blanc, Épinards, Pommes de terre|rth
 Fish and chips|p|Fish and chips|Cabillaud, Pâte à beignets, Bière, Frites surgelées, Sauce tartare|rsf
 Brandade de morue|p|Salt cod mash|Morue, Pommes de terre, Lait, Huile d’olive|rtc
 Bouillabaisse|p|Provençal fish stew|Dorade, Lotte, Moules, Fumet de poisson, Rouille, Croûtons|r
 Noix de Saint-Jacques poêlées|p|Pan-seared scallops|Coquilles Saint-Jacques, Beurre, Poireau, Crème liquide|r
 Pavé de saumon grillé|p|Grilled salmon|Saumon, Haricots verts, Riz, Beurre|rch
 Quenelles sauce Nantua|p|Pike dumplings in crayfish sauce|Quenelles de brochet, Bisque, Crème liquide|rt
-Paella|p|Paella|Riz, Crevettes, Moules, Calamars, Volaille, Chorizo, Bouillon de volaille|rtc
-Couscous royal|p|Couscous with mixed meats|Semoule de blé, Agneau, Volaille, Merguez, Pois chiches, Carotte, Courgette, Céleri branche, Mélange d’épices|rtc
-Tajine de poulet au citron|p|Chicken and lemon tagine|Volaille, Citron, Olives, Oignon, Mélange d’épices|rt
-Tajine d’agneau aux pruneaux|p|Lamb and prune tagine|Agneau, Abricots secs, Amandes, Graines de sésame, Mélange d’épices|rt
-Poulet rôti|p|Roast chicken|Volaille, Beurre, Fond de veau, Pommes de terre|rtch
-Poulet basquaise|p|Basque-style chicken|Volaille, Courgette, Tomate, Vin blanc, Jambon cru, Riz|rtc
+Paella|p|Paella|Riz, Crevettes, Moules, Calamars, Poulet, Chorizo, Bouillon de volaille|rtc
+Couscous royal|p|Couscous with mixed meats|Semoule de blé, Agneau, Poulet, Merguez, Pois chiches, Carotte, Courgette, Navet, Céleri branche, Mélange d’épices|rtc
+Tajine de poulet au citron|p|Chicken and lemon tagine|Poulet, Citron, Olives, Oignon, Mélange d’épices|rt
+Tajine d’agneau aux pruneaux|p|Lamb and prune tagine|Agneau, Pruneaux, Amandes, Graines de sésame, Mélange d’épices|rt
+Poulet rôti|p|Roast chicken|Poulet, Beurre, Fond de veau, Pommes de terre|rtch
+Poulet basquaise|p|Basque-style chicken|Poulet, Poivron, Tomate, Vin blanc, Jambon cru, Riz|rtc
 Escalope milanaise|p|Breaded veal cutlet|Veau, Chapelure, Œufs, Farine de blé, Pâtes sèches, Sauce tomate|r
-Escalope à la crème|p|Cutlet in cream sauce|Volaille, Crème fraîche, Champignons, Beurre, Farine de blé|rh
+Escalope à la crème|p|Cutlet in cream sauce|Dinde, Crème fraîche, Champignons, Beurre, Farine de blé|rh
 Cordon bleu et légumes|p|Cordon bleu with vegetables|Cordon bleu, Haricots verts, Beurre|c
 Saucisse purée|p|Sausage and mash|Saucisse, Purée en flocons, Lait, Beurre|rc
 Andouillette sauce moutarde|p|Tripe sausage in mustard sauce|Andouillette, Moutarde, Crème fraîche, Frites surgelées|r
 Lapin à la moutarde|p|Rabbit in mustard sauce|Lapin, Moutarde, Crème fraîche, Vin blanc|rt
 Gratin dauphinois|p|Potato gratin|Pommes de terre, Crème liquide, Lait, Ail|rtch
-Ratatouille|p|Ratatouille|Courgette, Tomate, Oignon, Huile d’olive|rtch
+Ratatouille|p|Ratatouille|Courgette, Aubergine, Poivron, Tomate, Oignon, Huile d’olive|rtch
 Tartiflette|p|Potato, bacon and Reblochon gratin|Pommes de terre, Reblochon, Lardons, Oignon, Crème fraîche, Vin blanc|rtf
 Raclette|p|Raclette|Fromage à raclette, Pommes de terre, Jambon cru, Cornichons|r
-Fondue savoyarde|p|Cheese fondue|Emmental, Vin blanc, Ail, Pain, Fécule de maïs, Rhum, cognac ou whisky|r
+Fondue savoyarde|p|Cheese fondue|Comté, Emmental, Vin blanc, Ail, Pain, Fécule de maïs, Kirsch ou calvados|r
 Aligot saucisse|p|Cheesy mash with sausage|Pommes de terre, Tomme fraîche, Crème fraîche, Beurre, Saucisse|rf
-Légumes grillés|p|Grilled vegetables|Courgette, Tomate, Huile d’olive|rh
+Légumes grillés|p|Grilled vegetables|Courgette, Aubergine, Poivron, Huile d’olive|rh
 Omelette aux champignons|p|Mushroom omelette|Œufs, Champignons, Beurre, Salade verte, Vinaigrette|rh
 Galette complète|p|Buckwheat pancake with ham, egg and cheese|Pâte à galettes de sarrasin, Jambon cuit, Œufs, Emmental, Beurre|rf
 Pizza margherita|p|Margherita pizza|Pâte à pizza, Sauce tomate, Mozzarella, Herbes fraîches|rsfb
@@ -471,41 +529,41 @@ Cheeseburger|p|Cheeseburger|Pain à burger, Bœuf, Cheddar, Salade verte, Tomate
 Burger au poulet croustillant|p|Crispy chicken burger|Pain à burger, Nuggets de poulet, Salade verte, Mayonnaise|sf
 Burger végétarien|p|Vegetarian burger|Pain à burger, Haché végétal, Cheddar, Salade verte, Tomate, Sauce burger|rsf
 Kebab|p|Doner kebab|Pain pita, Viande à kebab, Salade verte, Tomate, Oignon, Sauce blanche|sf
-Tacos au poulet|p|French-style chicken tacos|Tortilla de blé, Volaille, Frites surgelées, Fromage râpé, Crème liquide, Sauce samouraï|sf
+Tacos au poulet|p|French-style chicken tacos|Tortilla de blé, Poulet, Frites surgelées, Fromage râpé, Crème liquide, Sauce samouraï|sf
 Burrito au bœuf|p|Beef burrito|Tortilla de blé, Bœuf, Riz, Haricots rouges, Cheddar, Guacamole|sf
-Fajitas au poulet|p|Chicken fajitas|Tortilla de blé, Volaille, Courgette, Oignon, Crème fraîche, Guacamole, Mélange d’épices|rs
+Fajitas au poulet|p|Chicken fajitas|Tortilla de blé, Poulet, Poivron, Oignon, Crème fraîche, Guacamole, Mélange d’épices|rs
 Chili con carne|p|Chili con carne|Bœuf, Haricots rouges, Tomate, Oignon, Mélange d’épices, Riz|rtc
 Hot-dog|p|Hot dog|Pain à burger, Saucisse de Francfort, Moutarde, Ketchup, Oignon|sf
 Panini jambon fromage|p|Ham and cheese panini|Pain, Jambon cuit, Mozzarella, Tomate|bs
 Jambon-beurre|p|Ham and butter baguette|Pain, Jambon cuit, Beurre, Cornichons|bs
-Sandwich poulet crudités|p|Chicken salad sandwich|Pain, Volaille, Mayonnaise, Salade verte, Tomate, Œufs|bs
+Sandwich poulet crudités|p|Chicken salad sandwich|Pain, Poulet, Mayonnaise, Salade verte, Tomate, Œufs|bs
 Sandwich thon crudités|p|Tuna salad sandwich|Pain, Thon, Mayonnaise, Salade verte, Tomate, Œufs|bs
-Club sandwich|p|Club sandwich|Pain de mie, Volaille, Lardons, Mayonnaise, Œufs, Salade verte, Tomate|rsh
-Wrap au poulet|p|Chicken wrap|Tortilla de blé, Volaille, Salade verte, Sauce César, Parmesan|bs
+Club sandwich|p|Club sandwich|Pain de mie, Poulet, Lardons, Mayonnaise, Œufs, Salade verte, Tomate|rsh
+Wrap au poulet|p|Chicken wrap|Tortilla de blé, Poulet, Salade verte, Sauce César, Parmesan|bs
 Pan-bagnat|p|Pan bagnat (Niçoise sandwich)|Pain, Thon, Anchois, Œufs, Tomate, Olives, Huile d’olive|bs
 Bagel au saumon|p|Smoked salmon bagel|Pain bagel, Saumon fumé, Fromage frais à tartiner, Concombre|bs
 Falafel en pain pita|p|Falafel in pita bread|Pain pita, Falafels, Houmous, Salade verte, Sauce blanche|sf
 Nuggets de poulet|p|Chicken nuggets|Nuggets de poulet, Sauce barbecue|sfc
 Frites|p|Chips|Frites surgelées, Huile de tournesol|rsfc
-Poulet tikka masala|p|Chicken tikka masala|Volaille, Yaourt, Crème liquide, Sauce tomate, Curry en poudre, Riz|rst
-Poulet au beurre|p|Butter chicken|Volaille, Beurre, Crème liquide, Sauce tomate, Noix de cajou, Curry en poudre, Riz|r
-Curry vert au poulet|p|Green chicken curry|Volaille, Pâte de curry, Lait de coco, Sauce nuoc-mâm, Riz|r
+Poulet tikka masala|p|Chicken tikka masala|Poulet, Yaourt, Crème liquide, Sauce tomate, Curry en poudre, Riz|rst
+Poulet au beurre|p|Butter chicken|Poulet, Beurre, Crème liquide, Sauce tomate, Noix de cajou, Curry en poudre, Riz|r
+Curry vert au poulet|p|Green chicken curry|Poulet, Pâte de curry, Lait de coco, Sauce nuoc-mâm, Riz|r
 Pad thaï aux crevettes|p|Prawn pad thai|Nouilles de riz, Crevettes, Œufs, Cacahuètes, Sauce nuoc-mâm, Pousses de soja|rsf
 Bo bun|p|Vietnamese beef noodle salad|Nouilles de riz, Bœuf, Sauce nuoc-mâm, Cacahuètes, Salade verte, Pousses de soja|rsf
 Pho au bœuf|p|Beef pho|Bouillon de bœuf, Nouilles de riz, Bœuf, Sauce nuoc-mâm, Herbes fraîches|rs
 Riz cantonais|p|Egg fried rice|Riz, Œufs, Jambon cuit, Haricots verts, Sauce soja|rst
-Poulet au caramel|p|Caramel chicken|Volaille, Caramel, Sauce soja, Sauce nuoc-mâm, Riz|rst
+Poulet au caramel|p|Caramel chicken|Poulet, Caramel, Sauce soja, Sauce nuoc-mâm, Riz|rst
 Ramen au porc|p|Pork ramen|Nouilles de blé, Porc, Œufs, Sauce soja, Bouillon de volaille, Huile de sésame, Algue nori|r
 Assortiment de sushis|p|Sushi selection|Riz vinaigré, Saumon, Thon, Crevettes, Algue nori, Sauce soja, Wasabi, Gingembre mariné|rst
 Makis au saumon|p|Salmon maki|Riz vinaigré, Saumon, Algue nori, Fromage frais à tartiner, Sauce soja|rst
 Poke bowl au saumon|p|Salmon poke bowl|Riz vinaigré, Saumon, Avocat, Edamame, Graines de sésame, Sauce soja|rsf
 Bibimbap|p|Bibimbap|Riz, Bœuf, Œufs, Pousses de soja, Sauce soja, Huile de sésame|rf
-Moussaka|p|Moussaka|Agneau, Courgette, Sauce tomate, Sauce béchamel, Fromage râpé|rt
+Moussaka|p|Moussaka|Agneau, Aubergine, Sauce tomate, Sauce béchamel, Fromage râpé|rt
 Souvlaki et tzatziki|p|Souvlaki with tzatziki|Porc, Pain pita, Tzatziki, Tomate|sf
 Mafé|p|Peanut beef stew|Bœuf, Beurre de cacahuète, Tomate, Bouillon de bœuf, Riz|rt
-Poulet yassa|p|Senegalese lemon chicken|Volaille, Oignon, Citron, Moutarde, Olives, Riz|rt
+Poulet yassa|p|Senegalese lemon chicken|Poulet, Oignon, Citron, Moutarde, Olives, Riz|rt
 Thiéboudiène|p|Senegalese fish and rice|Cabillaud, Riz, Tomate, Carotte, Chou, Bouillon de légumes|rt
-Colombo de poulet|p|Caribbean chicken curry|Volaille, Curry en poudre, Lait de coco, Pommes de terre, Riz|rtf
+Colombo de poulet|p|Caribbean chicken curry|Poulet, Curry en poudre, Lait de coco, Pommes de terre, Riz|rtf
 Rougail saucisse|p|Réunion sausage stew|Saucisse, Tomate, Oignon, Riz, Lentilles|rtf
 Purée maison|p|Mashed potatoes|Pommes de terre, Lait, Beurre|rc
 Riz pilaf|p|Pilaf rice|Riz, Oignon, Beurre, Bouillon de volaille|rc
@@ -514,7 +572,7 @@ Mousse au chocolat|d|Chocolate mousse|Chocolat noir, Œufs, Beurre, Sucre|rtch
 Tarte Tatin|d|Caramelised apple tart|Pâte brisée, Pommes, Beurre, Sucre, Crème fraîche|rb
 Tarte au citron meringuée|d|Lemon meringue pie|Pâte sablée, Œufs, Citron, Beurre, Meringue|rbth
 Tarte aux pommes|d|Apple tart|Pâte brisée, Pommes, Compote, Sucre|rbtch
-Tarte aux fraises|d|Strawberry tart|Pâte sablée, Crème pâtissière, Fruits rouges|rbt
+Tarte aux fraises|d|Strawberry tart|Pâte sablée, Crème pâtissière, Fraises|rbt
 Tarte normande|d|Normandy apple tart|Pâte brisée, Pommes, Crème fraîche, Œufs, Poudre d’amande|rb
 Fondant au chocolat|d|Chocolate fondant|Chocolat noir, Beurre, Œufs, Farine de blé, Crème anglaise|rth
 Brownie|d|Brownie|Chocolat noir, Beurre, Œufs, Farine de blé, Noix|bsfrt
@@ -522,35 +580,35 @@ Cookie aux pépites de chocolat|d|Chocolate chip cookie|Farine de blé, Beurre, 
 Profiteroles|d|Profiteroles|Pâte à choux, Glace à la crème, Chocolat noir, Crème liquide|r
 Île flottante|d|Floating island|Blanc d’œuf, Crème anglaise, Caramel, Amandes|rc
 Riz au lait|d|Rice pudding|Riz, Lait, Sucre, Vanille|rtc
-Tiramisu|d|Tiramisu|Mascarpone, Œufs, Biscuits à la cuillère, Café, Porto ou madère, Cacao|rsth
+Tiramisu|d|Tiramisu|Mascarpone, Œufs, Biscuits à la cuillère, Café, Marsala, Cacao|rsth
 Panna cotta aux fruits rouges|d|Panna cotta with berries|Crème liquide, Gélatine, Sucre, Fruits rouges|rsh
 Crème caramel|d|Caramel custard|Lait, Œufs, Caramel|rtc
-Clafoutis aux cerises|d|Cherry clafoutis|Farine de blé, Œufs, Lait, Fruits rouges, Beurre|rb
-Baba au rhum|d|Rum baba|Pâte à brioche, Rhum, cognac ou whisky, Crème fouettée|rb
+Clafoutis aux cerises|d|Cherry clafoutis|Farine de blé, Œufs, Lait, Cerises, Beurre|rb
+Baba au rhum|d|Rum baba|Pâte à brioche, Rhum, Crème fouettée|rb
 Café gourmand|d|Coffee with mini desserts|Café, Crème liquide, Œufs, Chocolat noir, Biscuits spéculoos, Glace à la crème|rh
 Crêpe au sucre|d|Sugar pancake|Pâte à crêpes, Beurre, Sucre|rfs
 Crêpe pâte à tartiner|d|Chocolate hazelnut pancake|Pâte à crêpes, Pâte à tartiner cacao-noisette|rfs
 Gaufre chantilly|d|Waffle with whipped cream|Pâte à gaufres, Crème fouettée, Sucre|fsg
 Salade de fruits|d|Fruit salad|Fruits frais, Citron, Sucre|rtch
-Fromage blanc au miel|d|Fromage blanc with honey|Fromage blanc, Sucre|rch
+Fromage blanc au miel|d|Fromage blanc with honey|Fromage blanc, Miel|rch
 Cheesecake|d|Cheesecake|Fromage frais à tartiner, Biscuits spéculoos, Beurre, Œufs|rbs
 Pavlova aux fruits rouges|d|Berry pavlova|Meringue, Crème fouettée, Fruits rouges|rt
-Far breton|d|Breton prune flan|Farine de blé, Œufs, Lait, Abricots secs, Beurre|rb
+Far breton|d|Breton prune flan|Farine de blé, Œufs, Lait, Pruneaux, Beurre|rb
 Coupe dame blanche|d|Vanilla sundae with chocolate sauce|Glace à la crème, Chocolat noir, Crème fouettée, Amandes|gr
-Banana split|d|Banana split|Fruits frais, Glace à la crème, Chocolat noir, Crème fouettée, Amandes|gr
+Banana split|d|Banana split|Banane, Glace à la crème, Chocolat noir, Crème fouettée, Amandes|gr
 Glace vanille|d|Vanilla ice cream|Glace à la crème, Cornet de glace|g
 Glace chocolat|d|Chocolate ice cream|Glace à la crème, Chocolat noir, Cornet de glace|g
 Glace pistache|d|Pistachio ice cream|Glace à la crème, Pistaches, Cornet de glace|g
 Glace noisette|d|Hazelnut ice cream|Glace à la crème, Noisettes, Cornet de glace|g
 Glace caramel beurre salé|d|Salted caramel ice cream|Glace à la crème, Caramel au beurre salé, Cornet de glace|g
-Glace rhum-raisin|d|Rum and raisin ice cream|Glace à la crème, Raisins secs, Rhum, cognac ou whisky, Cornet de glace|g
+Glace rhum-raisin|d|Rum and raisin ice cream|Glace à la crème, Raisins secs, Rhum, Cornet de glace|g
 Sorbet citron|d|Lemon sorbet|Sorbet, Citron|gr
-Sorbet framboise|d|Raspberry sorbet|Sorbet, Fruits rouges|gr
-Baguette de tradition|b|Traditional baguette|Farine de blé, Levure chimique|b
+Sorbet framboise|d|Raspberry sorbet|Sorbet, Framboises|gr
+Baguette de tradition|b|Traditional baguette|Farine de blé, Levure de boulanger, Malt ou améliorant de panification|b
 Pain de campagne|b|Country loaf|Pain de campagne|b
-Pain aux céréales|b|Multigrain bread|Farine de blé, Mélange de graines pour pain|b
-Pain aux noix|b|Walnut bread|Farine de blé, Farine de seigle, Noix|b
-Fougasse aux olives|b|Olive flatbread|Farine de blé, Olives, Huile d’olive|b
+Pain aux céréales|b|Multigrain bread|Farine de blé, Levure de boulanger, Mélange de graines pour pain|b
+Pain aux noix|b|Walnut bread|Farine de blé, Farine de seigle, Levure de boulanger, Noix|b
+Fougasse aux olives|b|Olive flatbread|Farine de blé, Levure de boulanger, Olives, Huile d’olive|b
 Croissant|b|Croissant|Pâte à viennoiserie, Beurre, Œufs|bh
 Pain au chocolat|b|Chocolate pastry|Pâte à viennoiserie, Beurre, Œufs, Chocolat noir|bh
 Pain aux raisins|b|Raisin swirl|Pâte à viennoiserie, Crème pâtissière, Raisins secs, Œufs|bh
@@ -568,25 +626,91 @@ Opéra|b|Coffee and chocolate layer cake|Poudre d’amande, Œufs, Farine de bl�
 Macarons|b|Macarons|Poudre d’amande, Blanc d’œuf, Beurre, Sucre|bt
 Financier|b|Almond cake|Poudre d’amande, Blanc d’œuf, Farine de blé, Beurre|b
 Madeleine|b|Madeleine|Farine de blé, Œufs, Beurre, Levure chimique|bh
-Cannelé|b|Cannelé|Farine de blé, Œufs, Lait, Beurre, Rhum, cognac ou whisky|b
+Cannelé|b|Cannelé|Farine de blé, Œufs, Lait, Beurre, Rhum|b
 Flan pâtissier|b|Custard tart|Pâte brisée, Lait, Œufs, Fécule de maïs|b
 Galette des rois|b|Epiphany almond cake|Pâte feuilletée, Crème d’amande, Œufs|b
 Bûche au chocolat|b|Chocolate yule log|Génoise, Chocolat noir, Crème liquide, Beurre|bt
-Forêt-noire|b|Black Forest gateau|Génoise, Chocolat noir, Crème fouettée, Fruits rouges, Rhum, cognac ou whisky|b
-Kouign-amann|b|Breton butter cake|Farine de blé, Beurre, Sucre|b
+Forêt-noire|b|Black Forest gateau|Génoise, Chocolat noir, Crème fouettée, Cerises, Kirsch ou calvados|b
+Kouign-amann|b|Breton butter cake|Farine de blé, Levure de boulanger, Beurre, Sucre|b
 Meringue|b|Meringue|Meringue|b
 Sablés au beurre|b|Butter biscuits|Pâte sablée|b
 Friand à la viande|b|Sausage roll|Pâte feuilletée, Saucisse, Œufs|b
+Salade grecque|e|Greek salad|Tomate, Concombre, Oignon, Feta, Olives, Huile d’olive|rst
+Assiette de crudités|e|Raw vegetable platter|Carotte, Concombre, Betterave, Vinaigrette|rtch
+Soupe du jour|e|Soup of the day|Légumes de saison, Bouillon de légumes, Crème liquide|rch
+Croque-madame|e|Toasted ham and cheese sandwich with egg|Pain de mie, Jambon cuit, Emmental, Sauce béchamel, Œufs|rbsh
+Rôti de porc|p|Roast pork|Porc, Fond de veau, Pommes de terre, Moutarde|rtc
+Souris d’agneau|p|Lamb shank|Agneau, Fond de veau, Vin rouge, Purée en flocons|r
+Joue de bœuf|p|Braised beef cheek|Bœuf, Vin rouge, Fond de veau, Carotte|r
+Poisson du jour|p|Fish of the day|Cabillaud, Beurre, Légumes de saison, Riz|rch
+Moules frites|p|Mussels and chips|Moules, Vin blanc, Céleri branche, Oignon, Beurre, Frites surgelées|r
+Wok de légumes|p|Vegetable stir-fry|Légumes de saison, Nouilles de blé, Sauce soja, Huile de sésame|rsf
+Pain perdu|d|French toast|Pâte à brioche, Œufs, Lait, Beurre, Sucre|rhs
+Tarte au chocolat|d|Chocolate tart|Pâte sablée, Chocolat noir, Crème liquide, Œufs|rb
+Crumble aux pommes|d|Apple crumble|Pommes, Pâte à crumble, Glace à la crème|r
+Assiette de fromages|d|Cheese plate|Comté, Fromage de chèvre, Camembert, Pain, Noix|rh
+Muffin au chocolat|d|Chocolate muffin|Farine de blé, Œufs, Lait, Beurre, Chocolat noir, Levure chimique|bsh
+Cake au citron|d|Lemon loaf cake|Farine de blé, Œufs, Beurre, Citron, Levure chimique|bth
 Verre de vin blanc|x|Glass of white wine|Vin blanc|rh
 Verre de vin rouge|x|Glass of red wine|Vin rouge|rh
 Bière pression|x|Draught beer|Bière|rsfh
 Cidre|x|Cider|Cidre|r
-Kir|x|White wine with blackcurrant|Vin blanc|rh
+Kir|x|White wine with blackcurrant|Vin blanc, Crème de cassis|rh
 Chocolat chaud|x|Hot chocolate|Lait, Cacao, Crème fouettée|rsgh
 Cappuccino|x|Cappuccino|Café, Lait|rsgh
 Milk-shake|x|Milkshake|Lait, Glace à la crème|sfg
-Lassi à la mangue|x|Mango lassi|Yaourt, Fruits frais|rsf
-Mai tai|x|Mai tai|Rhum, cognac ou whisky, Sirop d’orgeat, Citron|r
+Lassi à la mangue|x|Mango lassi|Yaourt, Mangue|rsf
+Mai tai|x|Mai tai|Rhum, Sirop d’orgeat, Citron|r
+`;
+  /* mots de carte courants, quand le plat exact n'est pas connu : mot | ingrédients habituels */
+  const BASES = `burger|Pain à burger, Bœuf, Cheddar, Sauce burger
+cheese|Pain à burger, Bœuf, Cheddar, Sauce burger
+pizza|Pâte à pizza, Sauce tomate, Mozzarella
+quiche|Pâte brisée, Œufs, Crème fraîche, Emmental
+tarte|Pâte brisée, Œufs
+tartelette|Pâte sablée, Œufs
+risotto|Riz, Vin blanc, Parmesan, Beurre, Bouillon de légumes
+veloute|Bouillon de légumes, Crème liquide
+soupe|Bouillon de légumes, Crème liquide
+gratin|Crème liquide, Emmental
+wok|Sauce soja, Huile de sésame
+curry|Curry en poudre, Lait de coco
+tajine|Mélange d’épices
+couscous|Semoule de blé, Mélange d’épices, Céleri branche
+lasagnes|Feuilles de lasagnes, Sauce tomate, Sauce béchamel, Fromage râpé
+sandwich|Pain, Beurre
+baguette garnie|Pain, Beurre
+wrap|Tortilla de blé
+panini|Pain, Mozzarella
+bagel|Pain bagel, Fromage frais à tartiner
+tacos|Tortilla de blé, Frites surgelées, Fromage râpé, Crème liquide
+burrito|Tortilla de blé, Riz, Haricots rouges, Cheddar
+ramen|Nouilles de blé, Œufs, Sauce soja, Bouillon de volaille
+sushi|Riz vinaigré, Algue nori, Sauce soja, Wasabi
+sushis|Riz vinaigré, Algue nori, Sauce soja, Wasabi
+maki|Riz vinaigré, Algue nori, Sauce soja
+california|Riz vinaigré, Algue nori, Graines de sésame, Sauce soja
+poke|Riz vinaigré, Edamame, Graines de sésame, Sauce soja
+cheesecake|Fromage frais à tartiner, Biscuits spéculoos, Beurre, Œufs
+crumble|Pâte à crumble
+gateau|Farine de blé, Œufs, Beurre
+moelleux|Farine de blé, Œufs, Beurre, Chocolat noir
+fondant|Farine de blé, Œufs, Beurre, Chocolat noir
+muffin|Farine de blé, Œufs, Lait, Beurre, Levure chimique
+cake|Farine de blé, Œufs, Beurre, Levure chimique
+cookie|Farine de blé, Beurre, Œufs, Chocolat noir
+eclair|Pâte à choux, Crème pâtissière, Fondant pâtissier
+buche|Génoise, Crème liquide, Beurre
+entremets|Génoise, Crème liquide, Gélatine
+mousse|Œufs, Crème liquide
+croquettes|Chapelure, Œufs, Lait, Farine de blé
+beignets|Pâte à beignets
+milkshake|Lait, Glace à la crème
+smoothie|Fruits frais, Yaourt
+sundae|Glace à la crème, Crème fouettée
+parmentier|Pommes de terre, Lait, Beurre, Emmental
+bruschetta|Pain, Tomate, Mozzarella
+tartine|Pain
 `;
   const SECTIONS = { e: ['Entrées', 'Starters'], p: ['Plats', 'Main courses'], d: ['Desserts', 'Desserts'], b: ['Boulangerie et pâtisserie', 'Bakery'], x: ['Boissons', 'Drinks'] };
   /* titres de section reconnus dans une carte collée : [expression, titre français, titre anglais] */
@@ -620,6 +744,7 @@ Mai tai|x|Mai tai|Rhum, cognac ou whisky, Sirop d’orgeat, Citron|r
   const splitIng = s => { const out = []; let r = s; while (r) { const hit = names.find(n => r.startsWith(n) && (r.length === n.length || r.slice(n.length, n.length + 2) === ', ')); if (!hit) { const i = r.indexOf(', '); out.push(i < 0 ? r : r.slice(0, i)); r = i < 0 ? '' : r.slice(i + 2); } else { out.push(hit); r = r.slice(hit.length + 2); } } return out; };
   const plats = PLATS.trim().split('\n').map(l => { const [nom, sec, en, ing, met] = l.split('|'); return { nom, sec, en, ing: splitIng(ing), met, cle: norm(nom) }; });
   const platByName = new Map(plats.map(p => [p.cle, p]));
-  root.DATA = { ORDER, ALLERGENS, CEREALS, NUTS, SECTIONS, TITRES, METIERS, PARTAGES, ingredients, plats, norm, ing: n => byName.get(n), plat: n => platByName.get(norm(n)) };
+  const bases = BASES.trim().split('\n').map(l => { const [mot, ing] = l.split('|'); return { cle: norm(mot), ing: splitIng(ing) }; });
+  root.DATA = { ORDER, bases, ALLERGENS, CEREALS, NUTS, SECTIONS, TITRES, METIERS, PARTAGES, ingredients, plats, norm, ing: n => byName.get(n), plat: n => platByName.get(norm(n)) };
   if (typeof module !== 'undefined') module.exports = root.DATA;
 })(typeof window !== 'undefined' ? window : globalThis);
