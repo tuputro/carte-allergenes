@@ -227,7 +227,7 @@ Oignon|||oignons|
 Échalote|||echalotes|
 Ail||||
 Carotte|||carottes|
-Pommes de terre|||pomme de terre,patate,patates,pommes grenaille|
+Pommes de terre|||pommes vapeur,pommes sautees,pommes boulangere,pomme puree,pomme de terre,patate,patates,pommes grenaille|
 Frites surgelées||G=b|frites,potatoes|Certaines frites surgelées sont enrobées de farine de blé.
 Purée en flocons||U L|puree|Les flocons sont souvent traités aux sulfites.
 Salade verte|||laitue,mesclun,roquette,salade,mache,crudites|
@@ -393,7 +393,7 @@ Crème de cassis||U|liqueur de cassis,liqueur de fruits|
 Liqueur d’amande||N=a|amaretto|
 Sirop d’orgeat|N=a||orgeat|
 #Sucré et pâtisserie
-Sucre|||sucre glace,cassonade|
+Sucre|||sucre glace,cassonade,sucre roux,sucre de canne|
 Miel||||
 Sirop d’érable||||
 Caramel|||caramel liquide|

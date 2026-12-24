@@ -56,7 +56,7 @@
   const pret = p => !aTrancher(p).length && !manqueDetail(p).length;
   const detail = (i, det, en) => { const T = i === 0 ? D.CEREALS : i === 7 ? D.NUTS : null; return T ? [...(det || '')].filter(c => T[c]).map(c => T[c][en ? 1 : 0]).join(', ') : ''; };
   /* « blé, œufs, amande » : les mots à écrire pour un état donné */
-  const liste = (p, s = 'c', en = false) => etats(p).map((x, i) => (x.s === s ? (s === 'c' && detail(i, x.det, en)) || (en ? D.ALLERGENS[i].en : D.ALLERGENS[i].court) : null)).filter(Boolean);
+  const liste = (p, s = 'c', en = false) => etats(p).map((x, i) => (x.s === s ? (s === 'c' && detail(i, x.det, en)) || (en ? D.ALLERGENS[i].en : D.ALLERGENS[i].court).toLowerCase() : null)).filter(Boolean);
   /* ---------- partages de matériel ---------- */
   const partagesDe = (p, choix) => D.PARTAGES.filter(x => (choix || []).includes(x.v) && (x.tous || (x.mots && x.mots.test(p.n)) || (x.ing || []).some(i => (p.ing || []).includes(i))));
   const tracesPossibles = (p, choix) => { const e = etats(p), out = {}; partagesDe(p, choix).forEach(x => [...x.al].forEach(k => { const i = D.ORDER.indexOf(k); if (e[i].s === '0') (out[i] = out[i] || []).push(x.court); })); return out; };
@@ -84,13 +84,17 @@
   /* ---------- plats du projet ---------- */
   let seq = 0; const id = () => 'p' + Date.now().toString(36) + (seq++).toString(36);
   const creerPlat = (n, o = {}) => { const s = proposer(n, o.d); return Object.assign({ id: id(), n, d: '', x: '', e: '', s: 'Notre carte', ing: s.ing, m: {}, ok: false, src: s.source, note: '' }, o); };
-  const sectionDe = p => { const l = D.plat(p.nom || p); return l ? D.SECTIONS[l.sec] : ['Notre carte', 'Our menu']; };
+  /* rubrique d'un plat de la bibliothèque, selon le métier */
+  const rubriqueDe = (nom, metier) => { const l = D.plat(nom); if (!l) return 'Notre carte'; const k = l.cle;
+    if (metier === 'b') return /^(baguette|fougasse|pain (de campagne|aux cereales|aux noix))/.test(k) ? 'Pains' : /croissant|pain au chocolat|pain aux raisins|chausson|brioche|chouquette|kouign/.test(k) ? 'Viennoiseries' : 'bd'.includes(l.sec) ? 'Pâtisseries' : l.sec === 'x' ? 'Boissons' : 'Salé et sandwichs';
+    if (metier === 'g') return /glace|sorbet/.test(k) ? 'Glaces et sorbets' : l.sec === 'x' ? 'Boissons' : 'Gourmandises';
+    return D.SECTIONS[l.sec][0]; };
   const anglais = p => p.e || (D.plat(p.n) || {}).en || '';
-  const EN_SEC = t => { const T = D.TITRES.find(x => x[0].test(norm(t))) || Object.values(D.SECTIONS).map(x => [null, x[0], x[1]]).find(x => x[1] === t); return T ? T[2] : t === 'Notre carte' ? 'Our menu' : ''; };
+  const EN_SEC = t => { const T = D.TITRES.find(x => x[0].test(norm(t))) || Object.values(D.SECTIONS).map(x => [null, x[0], x[1]]).find(x => x[1] === t); return T ? T[2] : ({ 'Notre carte': 'Our menu', 'Salé et sandwichs': 'Savoury and sandwiches', Gourmandises: 'Sweet treats' }[t] || ''); };
   const rubriques = s => { const out = []; (s.plats || []).forEach(p => { let r = out.find(x => x.t === p.s); if (!r) out.push(r = { t: p.s, e: (s.enSec || {})[p.s] || EN_SEC(p.s), plats: [] }); r.plats.push(p); }); const o = s.ordre || []; return out.sort((a, b) => (o.indexOf(a.t) + 1 || 99) - (o.indexOf(b.t) + 1 || 99)); };
   const bilan = s => { const l = s.plats || []; return { total: l.length, faits: l.filter(p => p.ok).length, reste: l.filter(p => !p.ok).length, trancher: l.filter(p => !p.ok && aTrancher(p).length).length }; };
   /* objet transporté par le QR code */
   const carte = (s, o = {}) => ({ apercu: !!o.apercu, nom: (s.ent && s.ent.nom) || 'Notre établissement', tel: s.telPublic ? s.tel || '' : '', maj: s.maj || root.K && root.K.today() || new Date().toISOString().slice(0, 10), sections: rubriques(s).map(r => ({ t: r.t, e: r.e, plats: r.plats.filter(p => p.ok).map(p => { const e = etats(p); return { n: p.n, d: s.avecDesc === false ? '' : p.d, x: s.avecPrix === false ? '' : p.x, e: anglais(p), a: e.map(x => (x.s === '?' ? 'c' : x.s)).join(''), g: e[0].s === 'c' ? e[0].det : '', f: e[7].s === 'c' ? e[7].det : '' }; }) })).filter(r => r.plats.length) });
-  root.MOTEUR = { mots, lire, proposer, chercher, fiche, etats, aTrancher, manqueDetail, pret, detail, liste, partagesDe, tracesPossibles, analyser, creerPlat, sectionDe, anglais, EN_SEC, rubriques, bilan, carte, id };
+  root.MOTEUR = { mots, lire, proposer, chercher, fiche, etats, aTrancher, manqueDetail, pret, detail, liste, partagesDe, tracesPossibles, analyser, creerPlat, rubriqueDe, anglais, EN_SEC, rubriques, bilan, carte, id };
   if (typeof module !== 'undefined') module.exports = root.MOTEUR;
 })(typeof window !== 'undefined' ? window : globalThis);

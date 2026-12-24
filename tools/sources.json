@@ -1,0 +1,18 @@
+{
+ "inco": {"t": "Règlement (UE) n° 1169/2011, version consolidée (EUR-Lex)", "u": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02011R1169-20250401"},
+ "conso": {"t": "Code de la consommation, articles R412-12 à R412-16 (Légifrance)", "u": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032807848/"},
+ "sanction": {"t": "Code de la consommation, article R451-1 (Légifrance)", "u": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032808068/"},
+ "penal": {"t": "Code pénal, article 131-13, montant des contraventions (Légifrance)", "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417259"},
+ "sp": {"t": "Quels allergènes doivent être mentionnés ? (Entreprendre.Service-Public)", "u": "https://entreprendre.service-public.gouv.fr/vosdroits/F32192"},
+ "dgccrf": {"t": "Étiquetage des denrées alimentaires, 23 juillet 2026 (DGCCRF)", "u": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques-et-les-faq/etiquetage-des-denrees-alimentaires-les-regles-connaitre"},
+ "enquete": {"t": "Contrôle de l’application du règlement INCO, enquête 2015 (DGCCRF)", "u": "https://www.economie.gouv.fr/dgccrf/etiquetage-des-denrees-alimentaires-controle-lapplication-reglement-inco"},
+ "distance": {"t": "Vente à distance de denrées (Commission européenne, en anglais)", "u": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-information-consumers-legislation/distance-selling_en"},
+ "umih": {"t": "Guide allergènes en restauration commerciale, mai 2026 (UMIH, PDF)", "u": "https://www.umih.fr/assets/files/site/ressources/guides/Guide__Allergenes_Umih.pdf"},
+ "agri": {"t": "Guide du plan de maîtrise sanitaire, petite restauration collective, annexes 5.2 et 5.3 (ministère de l’Agriculture, PDF)", "u": "https://agriculture.gouv.fr/telecharger/127673"},
+ "hygiene": {"t": "Règlement (UE) 2021/382, allergènes et matériel (EUR-Lex)", "u": "https://eur-lex.europa.eu/eli/reg/2021/382/oj"},
+ "gluten": {"t": "Règlement d’exécution (UE) n° 828/2014 sur la mention « sans gluten » (EUR-Lex)", "u": "https://eur-lex.europa.eu/eli/reg_impl/2014/828/oj"},
+ "glutenue": {"t": "Aliments sans gluten (Commission européenne, en anglais)", "u": "https://food.ec.europa.eu/safety/labelling-and-nutrition/specific-groups/gluten-free-food_en"},
+ "has": {"t": "Fiche mémo anaphylaxie (Haute Autorité de santé, PDF)", "u": "https://www.has-sante.fr/upload/docs/application/pdf/2013-11/anaphylaxie_fiche_memo.pdf"},
+ "anses": {"t": "Allergies alimentaires, améliorer l’information (Anses, 2019)", "u": "https://www.anses.fr/fr/content/allergies-alimentaires-ameliorer-linformation-pour-prevenir-les-risques"},
+ "viandes": {"t": "Origine des viandes au restaurant (Entreprendre.Service-Public)", "u": "https://entreprendre.service-public.gouv.fr/actualites/A18108"}
+}

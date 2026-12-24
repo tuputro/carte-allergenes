@@ -1,0 +1,110 @@
+<!--{"title":"Carte des allergènes pour restaurant et boulangerie, prête à imprimer","desc":"Collez votre carte : chaque plat reçoit ses allergènes probables, vous vérifiez, vous imprimez tableau, chevalets, étiquettes et QR code. 29 € une fois, aperçu gratuit.","js":["docs","illus","accueil.js"],"ld":[{"@context":"https://schema.org","@type":"Service","name":"Carte Allergènes","serviceType":"Aide à la rédaction de l’information sur les allergènes","areaServed":"FR","audience":{"@type":"BusinessAudience","name":"Restaurants, boulangeries, snacks, food-trucks, traiteurs, glaciers, hôtels"},"offers":{"@type":"Offer","price":"29","priceCurrency":"EUR"}}]}-->
+<section class="heros">
+  <div class="mots">
+    <h1 data-split>Vos allergènes affichés, plat par plat</h1>
+    <p class="chapo">Collez votre carte telle quelle. Chaque plat reçoit ses allergènes probables, vous vérifiez sur vos étiquettes, vous imprimez.</p>
+    <div class="actions"><a class="k-btn" href="creer.html"><span class="rond" aria-hidden="true"></span>Commencer avec ma carte</a><a class="k-btn ghost" href="exemple.html">Voir un dossier fini</a></div>
+    <p class="prixligne"><b>{{prix}}</b> une seule fois. Aperçu gratuit, sans compte.</p>
+  </div>
+  <div class="table">
+    <div class="cadre">
+      {{assiettes}}
+      <div class="service" id="service">{{assiette}}<div class="met" id="met">{{plat:burger}}</div>{{cloche}}</div>
+      <div class="commande">
+        <fieldset class="choix" id="choix"><legend>Soulevez la cloche : qu’y a-t-il dans l’assiette ?</legend><button type="button" data-plat="Burger classique" data-ill="burger">Burger</button><button type="button" data-plat="Moules marinières" data-ill="moules">Moules marinières</button><button type="button" data-plat="Croissant" data-ill="croissant">Croissant</button><button type="button" data-plat="Salade César" data-ill="salade">Salade César</button><button type="button" data-plat="Crème brûlée" data-ill="creme">Crème brûlée</button></fieldset>
+        <p class="dit" id="dit" aria-live="polite">Voici les quatorze allergènes à déclarer en France et dans toute l’Union européenne. Choisissez un plat : ceux qu’il contient se lèvent.</p>
+      </div>
+    </div>
+  </div>
+  <figure class="feuille" id="feuille"><div class="page"><img src="assets/img/doc-heros.svg" width="842" height="595" alt="Un tableau des allergènes : les plats en lignes, les quatorze allergènes en colonnes avec leurs pictogrammes"></div><figcaption>Le vrai document, qui se remplit à chaque plat.</figcaption></figure>
+</section>
+
+<section class="etapes" id="etapes"><div class="colle"><div class="cadre">
+  <div><h2>De votre carte au mur, en quatre gestes</h2>
+  <ol class="recit" id="recit">
+    <li><h3>Vous collez votre carte</h3><p>Un plat par ligne, depuis un mail ou un fichier. Les rubriques et les prix sont reconnus.</p></li>
+    <li><h3>Chaque plat reçoit ses suggestions</h3><p>{{nb:ing}} ingrédients et {{nb:plats}} plats courants sont déjà renseignés. Ce qui dépend de la marque porte un point d’interrogation.</p></li>
+    <li><h3>Vous tranchez, étiquette en main</h3><p>Aucun plat ne sort sans votre validation. C’est vous qui savez ce que livre votre fournisseur.</p></li>
+    <li><h3>Vous imprimez, vous affichez</h3><p>Tableau, carte, chevalets, étiquettes, QR code, fiches pour l’équipe : tout est en A4.</p></li>
+  </ol></div>
+  <div class="plan" id="plan" data-n="0">
+    <div class="collee"><b>Plats</b>Blanquette de veau 18 €<br>Entrecôte sauce au poivre 24 €<br>Moules marinières 17 €<b>Desserts</b>Tarte au citron meringuée 8 €<br>Mousse au chocolat 7 €</div>
+    <ul class="rangs" aria-label="Allergènes proposés pour cinq plats">
+      <li style="--r:0ms">Blanquette de veau<span class="js-p"><span>{{pic:0}}</span><span>{{pic:2}}</span><span>{{pic:6}}</span><span data-q="oui">{{pic:8}}</span></span></li>
+      <li style="--r:70ms">Entrecôte sauce au poivre<span class="js-p"><span data-q="non">{{pic:5}}</span><span data-q="oui">{{pic:6}}</span><span data-q="oui">{{pic:8}}</span></span></li>
+      <li style="--r:140ms">Moules marinières<span class="js-p"><span>{{pic:6}}</span><span>{{pic:8}}</span><span>{{pic:11}}</span><span>{{pic:13}}</span></span></li>
+      <li style="--r:210ms">Tarte au citron meringuée<span class="js-p"><span>{{pic:0}}</span><span>{{pic:2}}</span><span>{{pic:6}}</span><span data-q="non">{{pic:7}}</span></span></li>
+      <li style="--r:280ms">Mousse au chocolat<span class="js-p"><span>{{pic:2}}</span><span>{{pic:6}}</span><span data-q="oui">{{pic:5}}</span></span></li>
+    </ul>
+    <p class="tampon" aria-hidden="true">Vérifié par vous</p>
+    <div class="sortie s1"><img src="assets/img/doc-tableau.svg" width="842" height="595" loading="lazy" alt="Le tableau des allergènes imprimé"></div>
+    <div class="sortie s2"><img src="assets/img/doc-carte.svg" width="595" height="842" loading="lazy" alt="La carte à pictogrammes imprimée"></div>
+    <div class="sortie s3"><img src="assets/img/doc-chevalet-qr.svg" width="298" height="211" loading="lazy" alt="Un chevalet de table avec QR code"></div>
+  </div>
+</div></div></section>
+
+<section class="bande sur-mauve"><div class="cadre">
+  <h2 data-reveal="left">Ce que vous sortez de l’imprimante</h2>
+  <p class="chapo">Des documents à vos couleurs, pensés pour l’endroit où ils vont : le comptoir, la vitrine, la table, le passe.</p>
+  <div class="docs">
+    <figure class="d-tab"><div class="vue rogne" style="--ra:1.5"><img src="assets/img/doc-tableau.svg" width="842" height="595" loading="lazy" alt="Tableau des allergènes d’un bistrot inventé, treize plats en lignes"></div><figcaption><h3>Le tableau du comptoir</h3><p>Plats en lignes, allergènes en colonnes. Un rond plein, il y en a. Un T, des traces sont possibles.</p></figcaption></figure>
+    <figure class="d-carte"><div class="vue rogne" style="--ra:.73"><img src="assets/img/doc-carte.svg" width="595" height="842" loading="lazy" alt="Carte à pictogrammes avec le détail écrit sous chaque plat"></div><figcaption><h3>La carte à pictogrammes</h3><p>À glisser dans vos menus, en français et en anglais.</p></figcaption></figure>
+    <figure class="d-chev"><div class="vue"><div class="tente"><div class="pli"><div class="face ar"></div><div class="face av" style="background-image:url(assets/img/doc-chevalet.svg)" role="img" aria-label="Chevalet plié pour un buffet : nom du plat, prix et allergènes"></div></div></div></div><figcaption><h3>Les chevalets</h3><p>Quatre par feuille. Vous coupez, vous pliez, vous posez devant le plat.</p></figcaption></figure>
+    <figure class="d-etiq"><div class="vue"><img src="assets/img/doc-etiquettes.svg" width="587" height="391" loading="lazy" alt="Planche d’étiquettes de vitrine d’une boulangerie inventée"></div><figcaption><h3>Les étiquettes de vitrine</h3><p>Grandes ou petites, avec le prix. Elles tombent juste sur les planches autocollantes de 99 mm de large.</p></figcaption></figure>
+    <figure class="d-qr"><div class="vue"><div class="duo-qr"><img src="assets/img/doc-qr.svg" width="595" height="842" loading="lazy" alt="Affiche « Une allergie ? Scannez notre carte. »"><div class="tel-cadre"><div class="ecran"><img src="assets/img/ecran-carte.png" width="390" height="715" loading="lazy" alt="La carte sur téléphone : le client touche ses allergènes, les plats concernés sont signalés"></div></div></div></div><figcaption><h3>Le QR code</h3><p>Votre client touche ses allergènes et voit quels plats en contiennent. <a href="{{lienExemple}}">Ouvrir la carte du bistrot inventé</a></p></figcaption></figure>
+    <figure class="d-proc"><div class="vue rogne" style="--ra:.8"><img src="assets/img/doc-procedure.svg" width="595" height="842" loading="lazy" alt="Affiche pour l’équipe : que faire quand un client annonce une allergie"></div><figcaption><h3>Le réflexe de l’équipe</h3><p>Une procédure en six gestes, des bons « allergie » à découper et la fiche de cuisine.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="bande"><div class="cadre regles">
+  <div><h2 data-reveal="left">Ce que la règle demande</h2><p class="chapo">Une information écrite, sur quatorze allergènes. Aucun logo imposé, aucun agrément à demander, aucun organisme à payer.</p><div data-reveal="scale">{{scene:vitrine}}</div></div>
+  <dl class="cas">
+    <div><dt>Repas sur place</dt><dd>Un écrit lisible et visible là où le client passe, qu’il consulte librement. Répondre « demandez au serveur » ne suffit pas. {{src:conso|Article R412-14}}</dd></div>
+    <div><dt>Vitrine et vente à emporter</dt><dd>La mention est sur le produit ou à côté, sans confusion avec le voisin. {{src:conso|Article R412-13}}</dd></div>
+    <div><dt>Livraison</dt><dd>Le client lit les allergènes avant de payer, puis de nouveau quand il reçoit son repas. {{src:distance|Commission européenne}}</dd></div>
+    <div><dt>Les traces</dt><dd>La liste obligatoire porte sur les ingrédients que vous mettez dans la recette. Les traces accidentelles se signalent à part, quand vous ne pouvez pas les éviter. <a href="traces-contamination-croisee.html">Notre guide</a></dd></div>
+    <div><dt>En cas d’oubli</dt><dd>Une contravention de 5<sup>e</sup> classe, soit 1 500 € au plus, 3 000 € en récidive. {{src:sanction|Article R451-1}}</dd></div>
+  </dl>
+</div></section>
+
+<section class="bande sur-corail"><div class="cadre regles">
+  <div data-reveal="scale">{{scene:table}}</div>
+  <div><h2>Le QR code aide. Le papier reste.</h2><p class="chapo">Un client sans téléphone, sans batterie ou sans réseau doit trouver la même information. Lors d’une enquête, la répression des fraudes a relevé comme non conforme le renvoi vers un site impossible à consulter sur place.</p><p>Chaque dossier contient donc les deux, et nos affiches QR rappellent où se trouve la version papier. {{src:enquete|Lire le compte rendu de la DGCCRF}}</p><p><a href="qr-code-allergenes.html">Le guide complet sur le QR code</a></p></div>
+</div></section>
+
+<section class="bande sur-jaune"><div class="cadre">
+  <h2>Vous servez quoi, vous ?</h2><p class="chapo">Les plats proposés, les supports et les conseils changent avec votre métier.</p>
+  <ul class="metiers" data-stagger="45" data-kind="scale">
+    <li><a href="creer.html?metier=r">{{metier:r}}Restaurant, bistrot</a></li><li><a href="creer.html?metier=b">{{metier:b}}Boulangerie, pâtisserie</a></li><li><a href="creer.html?metier=s">{{metier:s}}Snack, burger, pizza</a></li><li><a href="creer.html?metier=f">{{metier:f}}Food-truck</a></li><li><a href="creer.html?metier=t">{{metier:t}}Traiteur</a></li><li><a href="creer.html?metier=g">{{metier:g}}Glacier, salon de thé</a></li><li><a href="creer.html?metier=c">{{metier:c}}Cantine d’entreprise</a></li><li><a href="creer.html?metier=h">{{metier:h}}Hôtel, chambres d’hôtes</a></li>
+  </ul>
+</div></section>
+
+<section class="bande sur-mauve"><div class="cadre">
+  <h2 data-reveal="left">Trois outils gratuits, tout de suite</h2>
+  <div class="outils">
+    <a class="outil" href="recherche-allergenes.html" data-reveal="left"><h3>Quels allergènes dans… ?</h3><p>Tapez un ingrédient ou un plat : ce qu’il contient d’office, ce qui dépend de la marque.</p><div class="cherche-demo" aria-hidden="true"><div><span>Pesto</span>{{pic:6}}{{pic:7}}</div><div><span>Sauce César</span>{{pic:2}}{{pic:3}}{{pic:6}}{{pic:9}}</div><div><span>Surimi</span>{{pic:3}}{{pic:2}}{{pic:0}}</div></div><span class="lien">Chercher un ingrédient</span></a>
+    <a class="outil" href="test-affichage-allergenes.html" data-reveal="right"><h3>Ma carte est-elle en règle ?</h3><p>Quelques questions selon votre façon de vendre, une réponse point par point, avec les articles.</p><span class="lien">Faire le test</span></a>
+    <a class="outil" href="etiquette-allergenes.html" data-reveal="right"><h3>Une étiquette, sans payer</h3><p>Un produit, ses allergènes, son prix : la planche sort en PDF.</p><span class="lien">Faire une étiquette</span></a>
+  </div>
+</div></section>
+
+<section class="bande sur-aub" id="prix"><div class="cadre tarif">
+  <div><h2>Une addition, pas d’abonnement</h2><p class="chapo">Vous voyez votre dossier en entier avant de payer. S’il ne vous convient pas, vous êtes remboursé pendant 30 jours, sans avoir à vous justifier.</p>
+  <h3>Et les modèles gratuits ?</h3><p>Ils existent et ils suffisent pour une petite carte : le {{src:agri|ministère de l’Agriculture}} et l’{{src:umih|UMIH}} publient chacun un tableau à remplir. Nous proposons aussi <a href="tableau-allergenes-modele.html">un tableau vierge à imprimer</a>. Ce que vous payez ici, c’est le temps gagné : les suggestions plat par plat, les étiquettes, les chevalets, le QR code et la mise à jour.</p></div>
+  <div class="addition" data-reveal="clip"><h3>Dossier allergènes complet</h3><ul><li><span>Tableau, carte, chevalets, étiquettes</span><span>compris</span></li><li><span>Affiche, chevalets et page QR code</span><span>compris</span></li><li><span>Fiche cuisine, procédure, bons « allergie »</span><span>compris</span></li><li><span>Version anglaise</span><span>comprise</span></li><li><span>Modifications</span><span>12 mois</span></li></ul><p class="total"><span>À payer, une fois</span><b>{{prix}}</b></p><a class="k-btn" href="creer.html"><span class="rond" aria-hidden="true"></span>Commencer, c’est gratuit</a></div>
+</div></section>
+
+<section class="bande"><div class="cadre">
+  <h2>Avant de vous lancer</h2>
+  <div class="faq">
+    <details><summary>Combien de temps faut-il ?</summary><div class="rep"><p>Comptez une dizaine de minutes pour une carte de quinze plats si vos étiquettes sont sous la main. Vous pouvez vous arrêter et reprendre : tout est gardé sur votre appareil.</p></div></details>
+    <details><summary>Les suggestions sont-elles fiables ?</summary><div class="rep"><p>Elles partent des recettes courantes. Une marque peut ajouter du lait, du soja ou de la moutarde là où l’on ne l’attend pas : c’est pour cela que chaque plat doit être validé par vous, étiquettes en main, avant l’export. Le site n’écrit jamais « sans allergène » à votre place.</p></div></details>
+    <details><summary>Où vont mes informations ?</summary><div class="rep"><p>Nulle part. Votre carte reste dans votre navigateur. Même la page du QR code n’est stockée sur aucun serveur : tout son contenu est écrit dans le code lui-même. <a href="confidentialite.html">En savoir plus</a></p></div></details>
+    <details><summary>Et si je change un plat le mois prochain ?</summary><div class="rep"><p>Vous rouvrez votre carte, vous modifiez le plat, vous réimprimez. C’est compris pendant 12 mois. Pensez à remplacer le QR code : la carte est écrite dedans, l’ancien garde l’ancienne version.</p></div></details>
+    <details><summary>Le document rend-il mon établissement conforme ?</summary><div class="rep"><p>Il vous donne le bon support et les bonnes mentions. La conformité dépend de ce que vous affichez vraiment : des ingrédients exacts, un document à jour, visible par vos clients. Personne ne peut vous la garantir à distance.</p></div></details>
+  </div>
+  <h2 class="h2-suite">Pour comprendre</h2>
+  {{guides:affichage-allergenes-restaurant,14-allergenes-obligatoires,allergenes-boulangerie,controle-allergenes-amende,client-allergique-que-faire,traces-contamination-croisee}}
+</div></section>
+
+<section class="bande sur-jaune fin"><div class="cadre">{{ronde}}<h2>Votre carte est déjà écrite. Collez-la.</h2><p class="chapo">Vous verrez votre tableau se remplir avant même de donner le nom de votre établissement.</p><div class="actions"><a class="k-btn" href="creer.html"><span class="rond" aria-hidden="true"></span>Créer ma carte</a></div></div></section>
