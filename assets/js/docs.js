@@ -241,12 +241,12 @@
     { k: 'suivi', nom: 'Suivi des changements', desc: 'La trace de vos mises à jour, signée par l’équipe.' }];
   const TITRES = { tableau: 'Tableau des allergènes', carte: 'Carte à pictogrammes', chevalets: 'Chevalets de plats', etiquettes: 'Étiquettes de vitrine', qr: 'Affiche et chevalets QR code' };
   const fabrique = (s0, o = {}) => {
-    const s = Object.assign({ ent: {}, vente: [], partages: [], plats: [] }, s0); s.vente = s.vente || []; const T = THEMES[s.theme] || THEMES.citron, docs = LISTE.map(x => x.k).filter(k => (o.docs || s.docs || LISTE.map(x => x.k)).includes(k));
+    const s = Object.assign({ ent: {}, vente: [], partages: [], plats: [] }, s0); s.vente = s.vente || []; const T = THEMES[s.theme] || THEMES.citron, docs = LISTE.map(x => x.k).filter(k => (o.docs || (s.docs && s.docs.length ? s.docs : LISTE.map(x => x.k))).includes(k));
     const d = new Doc({ title: (o.titre || 'Allergènes') + ' - ' + nomEnt(s), author: nomEnt(s), subject: 'Information sur les allergènes', watermark: o.mark, margin: { t: 50, r: 44, b: 56, l: 44 }, theme: { ink: T.encre, muted: T.gris, accent: T.encre, soft: T.doux, line: T.ligne, onAccent: '#ffffff' },
       h1: (doc, t) => { const z = lbloc(doc, t, doc.m.l, doc.y, doc.W, { max: 25, min: 16, lignes: 2, color: T.encre }); doc.y += z.h + 8; doc.rect(doc.m.l, doc.y, doc.W, 3, { fill: T.fond }); doc.y += 15; },
       footer: (doc, p, n, tot) => { doc.str(coupe(doc, nomEnt(s), 8, p.w * .5), doc.m.l, p.h - 26, { size: 8, color: T.gris }); doc.str(`Mise à jour du ${dateMaj(s)}, page ${n} / ${tot}`, p.w - doc.m.r, p.h - 26, { size: 8, align: 'right', color: T.gris }); } });
     d.reperes = {}; const pose = (k, f) => { const n = d._ouvert ? d.pages.length : 0; f(); if (TITRES[k] && d.pages.length > n) d.outline.push({ s: TITRES[k], lvl: 1, page: n, y: 20 }); d.reperes[k] = n; };
-    if (o.couverture) { couverture(d, s, T); emploi(d, s, T, docs); }
+    if (o.couverture) { couverture(d, s, T); emploi(d, s, T, o.liste || docs); }
     const FN = { tableau: () => tableau(d, s, T), carte: () => { carte(d, s, T, false); if (s.en) carte(d, s, T, true); }, chevalets: () => chevalets(d, s, T), etiquettes: () => etiquettes(d, s, T), qr: () => qr(d, s, T, o.plan), cuisine: () => cuisine(d, s, T), procedure: () => procedure(d, s, T), suivi: () => suivi(d, s, T) };
     docs.forEach(k => pose(k, FN[k])); if (!d._ouvert) page(d);
     d.outline.sort((a, b) => a.page - b.page); return d;

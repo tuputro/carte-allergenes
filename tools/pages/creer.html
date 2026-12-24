@@ -1,0 +1,11 @@
+<!--{"title":"Créer ma carte des allergènes, plat par plat","classe":"p-creer","desc":"Collez votre carte, vérifiez les allergènes proposés pour chaque plat, imprimez tableau, chevalets, étiquettes et QR code. Aperçu gratuit, 29 € une seule fois.","css":["creer.css"],"js":["docs","illus","creer.js"]}-->
+<div class="atelier cadre">
+  <div class="at-haut"><h1>Votre carte des allergènes</h1>
+    <div class="at-outils"><button type="button" class="pastille" id="b-exemple">Remplir avec un exemple</button>
+      <details class="menu" id="menu-plus"><summary class="pastille">Mon fichier</summary><div><button type="button" id="b-sauver">Enregistrer mon travail dans un fichier</button><button type="button" id="b-ouvrir">Ouvrir un fichier enregistré</button><button type="button" id="b-vider">Tout effacer et recommencer</button><input type="file" id="f-ouvrir" accept=".json,application/json" class="vh" tabindex="-1" aria-label="Fichier de sauvegarde"></div></details></div></div>
+  <div class="bascule" id="bascule" role="group" aria-label="Affichage"><button type="button" aria-pressed="true" data-vue="questions">Mes réponses</button><button type="button" aria-pressed="false" data-vue="apercu">Mon document</button></div>
+  <div class="at-corps" id="corps" data-vue="questions">
+    <section class="at-q" aria-label="Questionnaire"><div id="assistant"><noscript><p class="reponse">Le questionnaire a besoin de JavaScript : tout se calcule dans votre navigateur, rien n’est envoyé. Sans lui, vous pouvez <a href="tableau-allergenes-modele.html">imprimer notre tableau vierge</a> et le remplir au stylo, ou lire <a href="exemple.html">un exemple de dossier</a>.</p></noscript></div><div id="livraison" hidden></div></section>
+    <aside class="at-a" aria-label="Aperçu du document"><div class="onglets" id="onglets" role="group" aria-label="Document affiché"></div><div id="apercu"></div><p class="at-note" id="at-note">L’aperçu porte un filigrane. Il disparaît sur le document acheté.</p></aside>
+  </div>
+</div>
