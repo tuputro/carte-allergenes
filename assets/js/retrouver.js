@@ -1,0 +1,10 @@
+/* retrouver.js — vérifier un paiement, rouvrir un fichier de sauvegarde */
+(function () {
+  'use strict';
+  const K = window.K, $ = K.$, ref = $('#ref'), er = $('#ref-e'), b = $('#b-ref'), fe = $('#fich-e'), dep = $('#depot');
+  const erreur = (m, c) => { c.textContent = m; }; $('#f-ref').addEventListener('submit', e => { e.preventDefault(); const v = ref.value.trim(); erreur('', er); ref.removeAttribute('aria-invalid');
+    if (!/^cs_[A-Za-z0-9_]{10,200}$/.test(v)) { erreur('La référence commence par cs_ et compte plusieurs dizaines de caractères. Copiez-la depuis votre reçu.', er); ref.setAttribute('aria-invalid', 'true'); ref.focus(); return; }
+    K.occupe(b, async () => { try { const j = await K.verify(v); K.dialog('Achat retrouvé', `Vous pouvez modifier et télécharger vos documents jusqu’au ${K.date(new Date(j.expire))}. Si vous avez un fichier de sauvegarde, ouvrez-le maintenant.`, [{ label: 'Aller à l’atelier', do: () => { location.href = 'creer.html'; } }]); } catch (x) { erreur(!window.CONFIG.lancement ? 'Les ventes ne sont pas encore ouvertes : il n’y a pas de paiement à retrouver pour le moment.' : x instanceof SyntaxError || x instanceof TypeError ? 'La vérification est impossible pour le moment. Réessayez dans quelques minutes.' : x.message, er); return false; } }); });
+  const ouvre = async f => { erreur('', fe); if (!f) return; try { if (f.size > 3e6) throw new Error('Ce fichier est trop gros pour être une sauvegarde.'); const st = K.store('carte-allergenes', {}); await st.importFile(f); K.ls.set('carte-allergenes', st.s); K.toast('Travail retrouvé, ouverture de l’atelier'); setTimeout(() => { location.href = 'creer.html'; }, K.calm ? 100 : 900); } catch (x) { erreur(x instanceof SyntaxError ? 'Ce fichier n’est pas une sauvegarde de Carte Allergènes.' : x.message, fe); } };
+  $('#fich').addEventListener('change', e => { ouvre(e.target.files[0]); e.target.value = ''; }); ['dragover', 'dragleave', 'drop'].forEach(t => dep.addEventListener(t, e => { e.preventDefault(); dep.classList.toggle('survol', t === 'dragover'); if (t === 'drop') ouvre(e.dataTransfer.files[0]); }));
+})();

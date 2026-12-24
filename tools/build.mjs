@@ -6,11 +6,12 @@ const w = { console, setTimeout, Intl, K: { date: d => new Date(d + 'T12:00').to
 const JOUR = '2026-12-24';
 for (const f of ['config.js', 'kit/pdf.js', 'kit/qr.js', 'assets/js/pictos.js', 'assets/js/glyphes.js', 'assets/js/data.js', 'assets/js/moteur.js', 'assets/js/format.js', 'assets/js/docs.js', 'assets/js/exemple.js', 'assets/js/illus.js']) vm.runInContext(rd(f), w, { filename: f });
 const { DATA: D, PICTOS: P, ILLUS: I, DOCS, FORMAT, MOTEUR: M, EXEMPLE, CONFIG: C } = w, base = (C.url || 'https://tuputro.github.io/carte-allergenes') + '/carte.html', prix = C.offres[0].prix;
-const vue = (nom, d, n, crop) => { d.finish(); let s = d.svg(n).replace(/<svg /, '<svg '); if (crop) s = s.replace(/viewBox="[^"]*"/, `viewBox="${crop}"`).replace('<rect width="100%" height="100%" fill="#fff"/>', '<rect width="842" height="842" fill="#fff"/>'); wr('assets/img/' + nom + '.svg', s); };
+const vue = (nom, d, n, crop) => { d.finish(); if (crop) { const [x, y, L, H] = crop.split(' ').map(Number), p = d.pages[n]; p.ops = p.ops.filter(o => { const [a, b, c = 0, e = 0] = o[0] === 'p' ? [o[1][0][1], o[1][0][2]] : o[0] === 'r' ? o.slice(1, 5) : [o[1], o[2]]; return a + c >= x - 2 && a <= x + L + 2 && b + e >= y - 2 && b <= y + H + 2; }); } let s = d.svg(n).replace(/<svg /, '<svg '); if (crop) s = s.replace(/viewBox="[^"]*"/, `viewBox="${crop}"`).replace('<rect width="100%" height="100%" fill="#fff"/>', '<rect width="842" height="842" fill="#fff"/>'); s = s.replace(/ xml:space="preserve"/g, '').replace(/(\d+\.\d)\d\b/g, '$1').replace(/ stroke-linecap="round" stroke-linejoin="round"/g, '').replace('<svg ', '<svg stroke-linecap="round" stroke-linejoin="round" '); wr('assets/img/' + nom + '.svg', s); };
 if (!process.argv.includes('--pages')) {
   const r = EXEMPLE.etat('r'), b = EXEMPLE.etat('b'), plan = FORMAT.plan(M.carte(r), base), un = k => DOCS.fabrique(r, { docs: [k], plan });
   vue('doc-tableau', un('tableau'), 0); vue('doc-carte', un('carte'), 0); vue('doc-qr', un('qr'), 0); vue('doc-chevalet-qr', un('qr'), 1, '0 210.5 297.6 210.5'); vue('doc-chevalet', un('chevalets'), 0, '297.6 210.5 297.6 210.5'); vue('doc-procedure', un('procedure'), 0); vue('doc-etiquettes', DOCS.fabrique(Object.assign(b, { etiq: 'g' }), { docs: ['etiquettes'] }), 0, '4 31 587 391');
   const h = EXEMPLE.etat('r'); h.plats = h.plats.slice(0, 5); vue('doc-heros', DOCS.fabrique(h, { docs: ['tableau'] }), 0);
+  vue('doc-vierge', DOCS.vierge(), 0);
   wr('assets/img/exemple-lien.txt', FORMAT.encode(M.carte(r)));
 }
 const lienEx = 'carte.html#' + rd('assets/img/exemple-lien.txt').trim();

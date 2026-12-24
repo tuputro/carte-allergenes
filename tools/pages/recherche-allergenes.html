@@ -1,0 +1,8 @@
+<!--{"title":"Quels allergènes dans cet ingrédient ou ce plat ? Recherche gratuite","desc":"Tapez un ingrédient ou un plat : pesto, bouillon, surimi, burger… et voyez ses allergènes probables, ceux qui dépendent de la marque et les pièges à connaître.","css":["outils.css"],"js":["data","recherche.js"]}-->
+<header class="entete"><div class="cadre"><p class="fil"><a href="outils.html">Outils gratuits</a></p><h1 data-split>Quels allergènes dans… ?</h1>
+<form class="grande-recherche" id="rech" role="search"><label class="vh" for="q">Ingrédient ou plat</label><input id="q" type="search" autocomplete="off" placeholder="Pesto, surimi, bouillon, tiramisu…"><button class="k-btn" type="submit">Chercher</button></form>
+<ul class="puces essais" id="essais" aria-label="Idées de recherche"></ul></div></header>
+<div class="cadre bande"><div id="res" aria-live="polite"><p class="chapo">{{nb:ing}} ingrédients et {{nb:plats}} plats sont renseignés. Commencez à taper, la réponse s’affiche tout de suite.</p></div>
+<div class="reponse" style="margin-top:2.4rem"><p><b>L’étiquette a toujours le dernier mot.</b> Ces réponses décrivent des recettes courantes. Une marque peut faire autrement, et changer du jour au lendemain. « Rien d’attendu » ne veut jamais dire « sans allergène ».</p></div>
+<h2 style="margin-top:3.5rem">La liste complète</h2><p class="chapo">Tous les ingrédients qui apportent ou peuvent apporter un allergène, par famille.</p>
+<div class="biblio">{{bibliotheque}}</div></div>
