@@ -53,7 +53,7 @@
     const steps = () => cfg.steps.filter(s => !s.when || s.when(store.s));
     const bar = h('div.k-bar', { role: 'progressbar', 'aria-label': 'Progression', 'aria-valuemin': 0, 'aria-valuemax': 100 }, h('i')), nav = h('ol.k-steps'), pane = h('div.k-pane', { tabindex: '-1' }), count = h('p.k-count'), saved = h('span.k-saved', 'Enregistré sur cet appareil'),
       back = h('button.k-btn.ghost', { type: 'button', onclick: () => go(i - 1) }, 'Retour'), next = h('button.k-btn', { type: 'submit' }, 'Continuer');
-    const form = h('form.k-wizard', { novalidate: true, onsubmit: e => { e.preventDefault(); if (!check()) return; const n = steps(); if (i < n.length - 1) go(i + 1); else cfg.onFinish && cfg.onFinish(store.s); } }, h('div.k-top', count, saved, bar, nav), pane, h('div.k-foot', back, next));
+    const form = h('form.k-wizard', { novalidate: true, onsubmit: e => { e.preventDefault(); const now = Date.now(); if (now - (form._t || 0) < 450 || !check()) return; form._t = now; const n = steps(); if (i < n.length - 1) go(i + 1); else cfg.onFinish && cfg.onFinish(store.s); } }, h('div.k-top', count, saved, bar, nav), pane, h('div.k-foot', back, next));
     el.replaceChildren(form);
     const flash = deb(() => { saved.classList.add('on'); setTimeout(() => saved.classList.remove('on'), 1400); }, 500);
     let live = []; // {f, wrap, err, refresh}
@@ -95,7 +95,7 @@
       const n = steps(); i = Math.max(0, Math.min(i, n.length - 1)); const s = n[i]; live = []; count.textContent = `Étape ${i + 1} sur ${n.length}`; const pc = Math.round((i + 1) / n.length * 100); bar.firstChild.style.transform = `scaleX(${pc / 100})`; bar.setAttribute('aria-valuenow', pc);
       nav.replaceChildren(...n.map((x, k) => h('li', { class: k < i ? 'done' : k === i ? 'on' : '' }, h('button', { type: 'button', disabled: k > i, 'aria-current': k === i ? 'step' : null, onclick: () => go(k) }, x.short || x.title))));
       pane.replaceChildren(h('h2', s.title), s.intro ? h('p.k-intro', typeof s.intro === 'function' ? s.intro(store.s) : s.intro) : '', h('div.k-fields', (typeof s.fields === 'function' ? s.fields(store.s) : s.fields).map(f => field(f, f.k).wrap)));
-      back.hidden = i === 0; next.textContent = i === n.length - 1 ? (cfg.finishLabel || 'Voir mon document') : 'Continuer'; motionButtons(form); cfg.onStep && cfg.onStep(i, s);
+      back.hidden = i === 0; next.textContent = i === n.length - 1 ? (cfg.finishLabel || 'Voir mon document') : 'Continuer'; motionButtons(form); const on = $('.on', nav); if (on) nav.scrollTo({ left: on.offsetLeft - nav.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2, behavior: calm ? 'auto' : 'smooth' }); cfg.onStep && cfg.onStep(i, s);
     }
     function go(k) { dir = k > i ? 1 : -1; i = k; const top = el.getBoundingClientRect().top; if (calm) { render(); } else { const a = pane.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translateX(${-26 * dir}px)` }], { duration: 130, easing: 'ease-in' }); a.onfinish = () => { render(); pane.animate([{ opacity: 0, transform: `translateX(${34 * dir}px)` }, { opacity: 1, transform: 'none' }], { duration: 330, easing: 'cubic-bezier(.2,.8,.2,1)' }); }; } if (top < 0) window.scrollTo({ top: scrollY + top - 90, behavior: calm ? 'auto' : 'smooth' }); pane.focus({ preventScroll: true }); }
     render(); return { go, render, get index() { return i; }, steps, check };
@@ -116,7 +116,7 @@
   K.offer = id => (C.offres || []).find(o => o.id === id) || (C.offres || [])[0];
   K.access = id => { const a = (ls.get('acces:' + C.id) || []).find(x => (x.offre === id || (x.inclut || []).includes(id)) && x.expire > Date.now()); return a || null; };
   K.verify = async sid => { const r = await fetch('/api/verify?session_id=' + encodeURIComponent(sid)); const j = await r.json(); if (!r.ok || !j.ok) throw new Error(j.message || 'Paiement introuvable.'); const all = (ls.get('acces:' + C.id) || []).filter(x => x.id !== sid); all.push({ id: sid, offre: j.offre, inclut: j.inclut || [], expire: j.expire }); ls.set('acces:' + C.id, all); return j; };
-  K.returning = async () => { const u = new URL(location.href), sid = u.searchParams.get('session_id'); if (!sid) return null; u.searchParams.delete('session_id'); history.replaceState(null, '', u); try { const j = await K.verify(sid); K.toast('Paiement confirmé, votre document est prêt.'); return j; } catch (e) { K.toast(e.message, 'bad'); return null; } };
+  K.returning = async () => { const u = new URL(location.href), sid = u.searchParams.get('session_id'); if (!sid) return null; u.searchParams.delete('session_id'); try { history.replaceState(null, '', u); } catch (e) {} try { const j = await K.verify(sid); K.toast('Paiement confirmé, votre document est prêt.'); return j; } catch (e) { K.toast(e.message, 'bad'); return null; } };
   /* make(filigrane|null) -> Doc ; livre le PDF si l'accès est payé, sinon ouvre le paiement */
   K.buy = async ({ offre, make, filename, extra }) => {
     const o = K.offer(offre), file = (filename || 'document') + '.pdf';
@@ -151,5 +151,6 @@
     const here = location.pathname.split('/').pop() || 'index.html'; $$('[data-nav] a').forEach(a => { if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page'); });
     K.motion();
   };
+  ['pageswap', 'pagereveal'].forEach(n => addEventListener(n, e => { const v = e.viewTransition; if (v) [v.ready, v.finished, v.updateCallbackDone].forEach(q => q && q.catch(() => {})); }));
   document.readyState === 'loading' ? addEventListener('DOMContentLoaded', K.init) : K.init();
 })();
