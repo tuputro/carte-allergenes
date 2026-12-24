@@ -9,6 +9,7 @@ Le site est statique : `python3 -m http.server 8000` dans ce dossier, puis http:
 ## Modifier
 
 - Les pages se modifient dans `tools/pages/*.html` (en-tête JSON puis contenu). Ensuite : `node tools/build.mjs`, qui régénère les pages de la racine, `favicon.svg` et les vues de documents de `assets/img/`. Ajouter `--pages` pour ne refaire que les pages.
+- Après un changement de l’exemple ou des pictogrammes : `python3 tools/captures.py` refait la capture du téléphone et l’image de partage (demande Playwright et Pillow).
 - Sources officielles citées : `tools/sources.json`.
 - Ingrédients et plats : `assets/js/data.js` (format expliqué en tête de fichier).
 - Documents PDF : `assets/js/docs.js`. Pictogrammes : `assets/js/pictos.js`. Illustrations : `assets/js/illus.js`.

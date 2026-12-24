@@ -62,5 +62,17 @@
  "viandes": {
   "t": "Origine des viandes au restaurant (Entreprendre.Service-Public)",
   "u": "https://entreprendre.service-public.gouv.fr/actualites/A18108"
+ },
+ "notice": {
+  "t": "Communication de la Commission sur les allergènes, 2017/C 428/01 (EUR-Lex)",
+  "u": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52017XC1213(01)"
+ },
+ "compta": {
+  "t": "Durées de conservation des documents (Service-Public)",
+  "u": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F10029"
+ },
+ "ddpp": {
+  "t": "Allergènes alimentaires (préfecture des Hauts-de-Seine, PDF)",
+  "u": "https://www.hauts-de-seine.gouv.fr/contenu/telechargement/23858/169754/file/Allerg%C3%A8nes%20alimentaires%20X.pdf"
  }
 }
